@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-11-28T22:59:14.176851+00:00",
+  "generated_at": "2026-11-29T12:41:46.141524+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -29,21 +29,6 @@
     {
       "source": "Indonesian Horror",
       "source_type": "movie",
-      "title": "Rest In Pink",
-      "url": "https://www.justwatch.com/id/movie/rest-in-pink",
-      "poster_url": "https://images.justwatch.com/poster/355689729/s332/rest-in-pink.jpg",
-      "year": "2025",
-      "quality": "HD",
-      "category": "Comedy, Mystery & Thriller",
-      "country": "Indonesia",
-      "providers": [
-        "KlikFilm"
-      ],
-      "provider": "KlikFilm"
-    },
-    {
-      "source": "Indonesian Horror",
-      "source_type": "movie",
       "title": "Sihir Tanah Kubur",
       "url": "https://www.justwatch.com/id/movie/sihir-tanah-kubur",
       "poster_url": "https://images.justwatch.com/poster/346771993/s332/sihir-tanah-kubur.jpg",
@@ -55,14 +40,24 @@
         "Netflix"
       ],
       "provider": "Netflix"
+    },
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "You Are Not Alone",
+      "url": "https://www.justwatch.com/id/movie/kamu-tidak-sendiri",
+      "poster_url": "https://images.justwatch.com/poster/299185184/s332/kamu-tidak-sendiri.jpg",
+      "year": "2022",
+      "quality": "HD",
+      "category": "Drama, Horror, Mystery & Thriller",
+      "country": "Indonesia",
+      "providers": [
+        "Netflix"
+      ],
+      "provider": "Netflix"
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/the-phoenix-incident": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-23T01:44:50.819528+00:00"
-    },
     "https://www.justwatch.com/id/movie/married-alive": {
       "match": false,
       "item": null,
@@ -1507,6 +1502,21 @@
       "match": false,
       "item": null,
       "checked_at": "2026-11-26T15:44:11.150359+00:00"
+    },
+    "https://www.justwatch.com/id/movie/kamu-tidak-sendiri": {
+      "match": true,
+      "item": {
+        "source": "Indonesian Horror",
+        "source_type": "movie",
+        "title": "You Are Not Alone",
+        "url": "https://www.justwatch.com/id/movie/kamu-tidak-sendiri",
+        "poster_url": "https://images.justwatch.com/poster/299185184/s332/kamu-tidak-sendiri.jpg",
+        "year": "2022",
+        "quality": "HD",
+        "category": "Drama, Horror, Mystery & Thriller",
+        "country": "Indonesia"
+      },
+      "checked_at": "2026-11-29T12:41:46.141524+00:00"
     }
   }
 }
