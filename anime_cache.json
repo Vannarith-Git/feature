@@ -1,12 +1,42 @@
 {
   "source": "Anime",
   "source_url": "https://www.iq.com/wiki/id_id/ranking?channel=4&sort=4&type=1425950065128833%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B",
-  "generated_at": "2026-11-27T08:21:52.577406+00:00",
+  "generated_at": "2026-12-01T20:28:35.533146+00:00",
   "providers": [
     "iQIYI"
   ],
   "feed_errors": [],
   "items": [
+    {
+      "source": "Anime",
+      "source_type": "series",
+      "title": "植物英雄趣味对决",
+      "url": "https://www.iq.com/play/11r9zdeaqzd?lang=id_id&utm_source=iq_ranking",
+      "poster_url": "https://pic7.iqiyipic.com/image/20261102/f7/4b/a_101749324_m_601_390_540.jpg",
+      "year": null,
+      "quality": null,
+      "category": "Anime · iQIYI",
+      "country": "Japan / China",
+      "provider": "iQIYI",
+      "providers": [
+        "iQIYI"
+      ]
+    },
+    {
+      "source": "Anime",
+      "source_type": "series",
+      "title": "咕嘎 Doro 的夏天本领营",
+      "url": "https://www.iq.com/play/ewda8shg7l?lang=id_id&utm_source=iq_ranking",
+      "poster_url": "https://pic4.iqiyipic.com/image/20261125/f1/40/a_101721602_m_601_m1_390_540.jpg",
+      "year": null,
+      "quality": null,
+      "category": "Anime · iQIYI",
+      "country": "Japan / China",
+      "provider": "iQIYI",
+      "providers": [
+        "iQIYI"
+      ]
+    },
     {
       "source": "Anime",
       "source_type": "series",
@@ -276,39 +306,45 @@
       "providers": [
         "iQIYI"
       ]
-    },
-    {
-      "source": "Anime",
-      "source_type": "series",
-      "title": "鸭妈妈的乐园",
-      "url": "https://www.iq.com/play/24jks2rzn01?lang=id_id&utm_source=iq_ranking",
-      "poster_url": "https://pic2.iqiyipic.com/image/20261117/29/be/a_101664859_m_601_m1_390_540.jpg",
-      "year": null,
-      "quality": null,
-      "category": "Anime · iQIYI",
-      "country": "Japan / China",
-      "provider": "iQIYI",
-      "providers": [
-        "iQIYI"
-      ]
-    },
-    {
-      "source": "Anime",
-      "source_type": "series",
-      "title": "奇妙老屋闯关大冒险",
-      "url": "https://www.iq.com/play/wjlr8ov61l?lang=id_id&utm_source=iq_ranking",
-      "poster_url": "https://pic5.iqiyipic.com/image/20261001/d7/bc/a_101592142_m_601_390_540.jpg",
-      "year": null,
-      "quality": null,
-      "category": "Anime · iQIYI",
-      "country": "Japan / China",
-      "provider": "iQIYI",
-      "providers": [
-        "iQIYI"
-      ]
     }
   ],
   "candidate_results": {
+    "https://www.iq.com/play/11r9zdeaqzd?lang=id_id&utm_source=iq_ranking": {
+      "match": true,
+      "item": {
+        "source": "Anime",
+        "source_type": "series",
+        "title": "植物英雄趣味对决",
+        "url": "https://www.iq.com/play/11r9zdeaqzd?lang=id_id&utm_source=iq_ranking",
+        "poster_url": "https://pic7.iqiyipic.com/image/20261102/f7/4b/a_101749324_m_601_390_540.jpg",
+        "year": null,
+        "quality": null,
+        "category": "Anime · iQIYI",
+        "country": "Japan / China",
+        "provider": "iQIYI",
+        "providers": [
+          "iQIYI"
+        ]
+      }
+    },
+    "https://www.iq.com/play/ewda8shg7l?lang=id_id&utm_source=iq_ranking": {
+      "match": true,
+      "item": {
+        "source": "Anime",
+        "source_type": "series",
+        "title": "咕嘎 Doro 的夏天本领营",
+        "url": "https://www.iq.com/play/ewda8shg7l?lang=id_id&utm_source=iq_ranking",
+        "poster_url": "https://pic4.iqiyipic.com/image/20261125/f1/40/a_101721602_m_601_m1_390_540.jpg",
+        "year": null,
+        "quality": null,
+        "category": "Anime · iQIYI",
+        "country": "Japan / China",
+        "provider": "iQIYI",
+        "providers": [
+          "iQIYI"
+        ]
+      }
+    },
     "https://www.iq.com/play/1v892u893ad?lang=id_id&utm_source=iq_ranking": {
       "match": true,
       "item": {
@@ -623,42 +659,6 @@
         "title": "方块伙伴奇妙旅程",
         "url": "https://www.iq.com/play/1hsqld0gwud?lang=id_id&utm_source=iq_ranking",
         "poster_url": "https://pic9.iqiyipic.com/image/20261012/e2/1d/a_101655067_m_601_390_540.jpg",
-        "year": null,
-        "quality": null,
-        "category": "Anime · iQIYI",
-        "country": "Japan / China",
-        "provider": "iQIYI",
-        "providers": [
-          "iQIYI"
-        ]
-      }
-    },
-    "https://www.iq.com/play/24jks2rzn01?lang=id_id&utm_source=iq_ranking": {
-      "match": true,
-      "item": {
-        "source": "Anime",
-        "source_type": "series",
-        "title": "鸭妈妈的乐园",
-        "url": "https://www.iq.com/play/24jks2rzn01?lang=id_id&utm_source=iq_ranking",
-        "poster_url": "https://pic2.iqiyipic.com/image/20261117/29/be/a_101664859_m_601_m1_390_540.jpg",
-        "year": null,
-        "quality": null,
-        "category": "Anime · iQIYI",
-        "country": "Japan / China",
-        "provider": "iQIYI",
-        "providers": [
-          "iQIYI"
-        ]
-      }
-    },
-    "https://www.iq.com/play/wjlr8ov61l?lang=id_id&utm_source=iq_ranking": {
-      "match": true,
-      "item": {
-        "source": "Anime",
-        "source_type": "series",
-        "title": "奇妙老屋闯关大冒险",
-        "url": "https://www.iq.com/play/wjlr8ov61l?lang=id_id&utm_source=iq_ranking",
-        "poster_url": "https://pic5.iqiyipic.com/image/20261001/d7/bc/a_101592142_m_601_390_540.jpg",
         "year": null,
         "quality": null,
         "category": "Anime · iQIYI",
