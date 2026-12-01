@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-11-30T12:21:15.414089+00:00",
+  "generated_at": "2026-12-01T02:52:43.490869+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -9,65 +9,55 @@
     "KlikFilm",
     "Viu"
   ],
-  "provider_errors": [
-    "Netflix: HTTPError",
-    "Prime Video: HTTPError",
-    "Catchplay: HTTPError",
-    "KlikFilm: HTTPError",
-    "Viu: HTTPError"
+  "provider_errors": [],
+  "items": [
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "Dosa: Penebusan atau Pengampunan",
+      "url": "https://www.justwatch.com/id/movie/dosa-penebusan-atau-pengampunan",
+      "poster_url": "https://images.justwatch.com/poster/345524325/s332/dosa-penebusan-atau-pengampunan.jpg",
+      "year": "2026",
+      "quality": "HD",
+      "category": "Horror",
+      "country": "Indonesia",
+      "providers": [
+        "Catchplay"
+      ],
+      "provider": "Catchplay"
+    },
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "Sihir Tanah Kubur",
+      "url": "https://www.justwatch.com/id/movie/sihir-tanah-kubur",
+      "poster_url": "https://images.justwatch.com/poster/346771993/s332/sihir-tanah-kubur.jpg",
+      "year": "2026",
+      "quality": "HD",
+      "category": "Horror, Mystery & Thriller",
+      "country": "Indonesia",
+      "providers": [
+        "Netflix"
+      ],
+      "provider": "Netflix"
+    },
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "You Are Not Alone",
+      "url": "https://www.justwatch.com/id/movie/kamu-tidak-sendiri",
+      "poster_url": "https://images.justwatch.com/poster/299185184/s332/kamu-tidak-sendiri.jpg",
+      "year": "2022",
+      "quality": "HD",
+      "category": "Drama, Horror, Mystery & Thriller",
+      "country": "Indonesia",
+      "providers": [
+        "Netflix"
+      ],
+      "provider": "Netflix"
+    }
   ],
-  "items": [],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/married-alive": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-23T01:44:50.819528+00:00"
-    },
-    "https://www.justwatch.com/id/movie/the-man-who-saves-the-world": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-23T01:44:50.819528+00:00"
-    },
-    "https://www.justwatch.com/id/movie/wardriver": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-23T01:44:50.819528+00:00"
-    },
-    "https://www.justwatch.com/id/movie/curse-of-the-faceless-man": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-23T06:35:46.641609+00:00"
-    },
-    "https://www.justwatch.com/id/movie/the-paradise": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-23T06:35:46.641609+00:00"
-    },
-    "https://www.justwatch.com/id/movie/under-the-skin": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-23T12:07:32.994833+00:00"
-    },
-    "https://www.justwatch.com/id/movie/jesus-land": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-23T12:07:32.994833+00:00"
-    },
-    "https://www.justwatch.com/id/movie/fresh-meat": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-23T12:07:32.994833+00:00"
-    },
-    "https://www.justwatch.com/id/movie/playing-with-fire-an-ecosexual-emergency": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-23T12:07:32.994833+00:00"
-    },
-    "https://www.justwatch.com/id/movie/anna-comes-home": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-23T12:07:32.994833+00:00"
-    },
     "https://www.justwatch.com/id/movie/the-addams-family-2019": {
       "match": false,
       "item": null,
@@ -1477,6 +1467,56 @@
         "country": "Indonesia"
       },
       "checked_at": "2026-11-29T12:41:46.141524+00:00"
+    },
+    "https://www.justwatch.com/id/movie/x": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-01T02:52:43.490869+00:00"
+    },
+    "https://www.justwatch.com/id/movie/the-night-of-the-hunter": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-01T02:52:43.490869+00:00"
+    },
+    "https://www.justwatch.com/id/movie/it-comes-at-night": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-01T02:52:43.490869+00:00"
+    },
+    "https://www.justwatch.com/id/movie/from-beyond": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-01T02:52:43.490869+00:00"
+    },
+    "https://www.justwatch.com/id/movie/hansel-and-gretel-witch-hunters": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-01T02:52:43.490869+00:00"
+    },
+    "https://www.justwatch.com/id/movie/invasion-of-the-body-snatchers": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-01T02:52:43.490869+00:00"
+    },
+    "https://www.justwatch.com/id/movie/the-texas-chainsaw-massacre-2": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-01T02:52:43.490869+00:00"
+    },
+    "https://www.justwatch.com/id/movie/once-bitten": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-01T02:52:43.490869+00:00"
+    },
+    "https://www.justwatch.com/id/movie/vampires-kiss": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-01T02:52:43.490869+00:00"
+    },
+    "https://www.justwatch.com/id/movie/delirious": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-01T02:52:43.490869+00:00"
     }
   }
 }
