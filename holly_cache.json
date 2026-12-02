@@ -2,8 +2,44 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-01T02:52:03.760349+00:00",
+  "generated_at": "2026-12-02T16:23:09.578339+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "In a Holidaze",
+      "url": "https://hollymoviehd.cc/in-a-holidaze-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "The Man with the Bag",
+      "url": "https://hollymoviehd.cc/the-man-with-the-bag-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Dead Eyes",
+      "url": "https://hollymoviehd.cc/dead-eyes-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/o7MYJveV146pg2HQbQuv2LFK09y.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "The Night Driver",
+      "url": "https://hollymoviehd.cc/the-night-driver-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/wVnSiYL4MqN7utunt8ZdAcegje8.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -235,42 +271,6 @@
       "title": "Perfect Liars",
       "url": "https://hollymoviehd.cc/perfect-liars-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Way of the Warrior Kid",
-      "url": "https://hollymoviehd.cc/way-of-the-warrior-kid-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Nate Bargatze: Good for Nathan",
-      "url": "https://hollymoviehd.cc/nate-bargatze-good-for-nathan-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/fho1KwBlnQZjnup5LYNLxEGkGpn.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Breeder",
-      "url": "https://hollymoviehd.cc/breeder-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "You Can See Everything",
-      "url": "https://hollymoviehd.cc/you-can-see-everything-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
       "year": "2026",
       "quality": "HD"
     }
