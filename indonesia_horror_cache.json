@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-02T16:23:48.455652+00:00",
+  "generated_at": "2026-12-03T18:23:24.377482+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -9,69 +9,14 @@
     "KlikFilm",
     "Viu"
   ],
-  "provider_errors": [],
-  "items": [
-    {
-      "source": "Indonesian Horror",
-      "source_type": "movie",
-      "title": "Bloodlust Beauty",
-      "url": "https://www.justwatch.com/id/movie/bloodlust-beauty",
-      "poster_url": "https://images.justwatch.com/poster/326150080/s332/bloodlust-beauty.jpg",
-      "year": "2019",
-      "quality": null,
-      "category": "Drama, Horror, Mystery & Thriller",
-      "country": "Indonesia",
-      "providers": [
-        "Netflix"
-      ],
-      "provider": "Netflix"
-    },
-    {
-      "source": "Indonesian Horror",
-      "source_type": "movie",
-      "title": "Dosa: Penebusan atau Pengampunan",
-      "url": "https://www.justwatch.com/id/movie/dosa-penebusan-atau-pengampunan",
-      "poster_url": "https://images.justwatch.com/poster/345524325/s332/dosa-penebusan-atau-pengampunan.jpg",
-      "year": "2026",
-      "quality": "HD",
-      "category": "Horror",
-      "country": "Indonesia",
-      "providers": [
-        "Catchplay"
-      ],
-      "provider": "Catchplay"
-    },
-    {
-      "source": "Indonesian Horror",
-      "source_type": "movie",
-      "title": "Sihir Tanah Kubur",
-      "url": "https://www.justwatch.com/id/movie/sihir-tanah-kubur",
-      "poster_url": "https://images.justwatch.com/poster/346771993/s332/sihir-tanah-kubur.jpg",
-      "year": "2026",
-      "quality": "HD",
-      "category": "Horror, Mystery & Thriller",
-      "country": "Indonesia",
-      "providers": [
-        "Netflix"
-      ],
-      "provider": "Netflix"
-    },
-    {
-      "source": "Indonesian Horror",
-      "source_type": "movie",
-      "title": "You Are Not Alone",
-      "url": "https://www.justwatch.com/id/movie/kamu-tidak-sendiri",
-      "poster_url": "https://images.justwatch.com/poster/299185184/s332/kamu-tidak-sendiri.jpg",
-      "year": "2022",
-      "quality": "HD",
-      "category": "Drama, Horror, Mystery & Thriller",
-      "country": "Indonesia",
-      "providers": [
-        "Netflix"
-      ],
-      "provider": "Netflix"
-    }
+  "provider_errors": [
+    "Netflix: HTTPError",
+    "Prime Video: HTTPError",
+    "Catchplay: HTTPError",
+    "KlikFilm: HTTPError",
+    "Viu: HTTPError"
   ],
+  "items": [],
   "candidate_results": {
     "https://www.justwatch.com/id/movie/surviving-hurricane-otis": {
       "match": false,
