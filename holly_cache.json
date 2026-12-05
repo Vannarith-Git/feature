@@ -2,8 +2,35 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-02T16:23:09.578339+00:00",
+  "generated_at": "2026-12-05T01:17:38.409935+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Sense and Sensibility",
+      "url": "https://hollymoviehd.cc/sense-and-sensibility-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "url": "https://hollymoviehd.cc/diary-of-a-wimpy-kid-christmas-the-getaway-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "The Gallerist",
+      "url": "https://hollymoviehd.cc/the-gallerist-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -244,33 +271,6 @@
       "title": "Ghosts: The Possession of Button House",
       "url": "https://hollymoviehd.cc/ghosts-the-possession-of-button-house-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/vdRbC8masrQDyhFHLOGECEMllPV.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "The Copycat Killer",
-      "url": "https://hollymoviehd.cc/the-copycat-killer-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/5voyefy7shN88ULTxnhHJ9Y8oBA.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "The Mosquito Bowl",
-      "url": "https://hollymoviehd.cc/the-mosquito-bowl-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/zbT4sxoCEeFWlQG4SC5X9Q8v6PC.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Perfect Liars",
-      "url": "https://hollymoviehd.cc/perfect-liars-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg",
       "year": "2026",
       "quality": "HD"
     }
