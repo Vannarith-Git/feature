@@ -2,8 +2,17 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-05T01:17:38.409935+00:00",
+  "generated_at": "2026-12-05T18:13:18.988754+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "The Snowflake Effect",
+      "url": "https://hollymoviehd.cc/the-snowflake-effect-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/dzE3TMIHNux9NMpyRcU6BxjAkaZ.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -225,7 +234,7 @@
       "source_type": "movie",
       "title": "Gamitan 2",
       "url": "https://hollymoviehd.cc/gamitan-2-2026/",
-      "poster_url": "https://hollymoviehd.cc/wp-content/themes/Hollymoviehd/assets/css/img/noimg.png",
+      "poster_url": "https://m.media-amazon.com/images/M/MV5BZGRjYzk4N2UtMzZkNC00YjIzLWExNzItNzFhMjMwZTM3NTBkXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
       "year": "2026",
       "quality": "HD"
     },
@@ -262,15 +271,6 @@
       "title": "The Slightest Touch",
       "url": "https://hollymoviehd.cc/the-slightest-touch-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/dKdzTcCrILy0cCrjUSRiLQeaWLJ.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Ghosts: The Possession of Button House",
-      "url": "https://hollymoviehd.cc/ghosts-the-possession-of-button-house-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/vdRbC8masrQDyhFHLOGECEMllPV.jpg",
       "year": "2026",
       "quality": "HD"
     }
