@@ -2,8 +2,17 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-06T07:49:50.058369+00:00",
+  "generated_at": "2026-12-06T16:44:28.415212+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "A Grand Biltmore Christmas",
+      "url": "https://hollymoviehd.cc/a-grand-biltmore-christmas-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -262,15 +271,6 @@
       "title": "Chinita",
       "url": "https://hollymoviehd.cc/chinita-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/qY65DesGRbGxNgrxkK55sf8LPi6.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Model Citizen",
-      "url": "https://hollymoviehd.cc/model-citizen-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
       "year": "2026",
       "quality": "HD"
     }

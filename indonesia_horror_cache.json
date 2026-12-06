@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-05T09:17:58.849416+00:00",
+  "generated_at": "2026-12-06T16:45:05.496197+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -58,11 +58,6 @@
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/shot-reverse-shot": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-23T23:25:27.703824+00:00"
-    },
     "https://www.justwatch.com/id/movie/a-sunday-at-105": {
       "match": false,
       "item": null,
@@ -1527,6 +1522,11 @@
       "match": false,
       "item": null,
       "checked_at": "2026-12-04T09:48:03.174540+00:00"
+    },
+    "https://www.justwatch.com/id/movie/resident-evil-2026": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-06T16:45:05.496197+00:00"
     }
   }
 }
