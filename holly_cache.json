@@ -2,8 +2,26 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-05T18:13:18.988754+00:00",
+  "generated_at": "2026-12-06T07:49:50.058369+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Omega",
+      "url": "https://hollymoviehd.cc/omega-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/2pTjRxMJjIzHgtFWRhE2RK7JFyB.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Quantum Supremacy",
+      "url": "https://hollymoviehd.cc/quantum-supremacy-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/oU9td2mvEu04rLGlynziVmNo16b.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -253,24 +271,6 @@
       "title": "Model Citizen",
       "url": "https://hollymoviehd.cc/model-citizen-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Street Fighter",
-      "url": "https://hollymoviehd.cc/street-fighter-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/pwUb3gdkSrlyMZWs0MFOQg3N5s7.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "The Slightest Touch",
-      "url": "https://hollymoviehd.cc/the-slightest-touch-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/dKdzTcCrILy0cCrjUSRiLQeaWLJ.jpg",
       "year": "2026",
       "quality": "HD"
     }
