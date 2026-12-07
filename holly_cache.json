@@ -2,8 +2,53 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-06T16:44:28.415212+00:00",
+  "generated_at": "2026-12-07T15:31:23.455145+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "An Angel in My Stocking",
+      "url": "https://hollymoviehd.cc/an-angel-in-my-stocking-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/sk2kU5bXAfW3sgt8Brs8lNsfk5m.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Mistletoe and Mimosas",
+      "url": "https://hollymoviehd.cc/mistletoe-and-mimosas-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/nxU3FefyvZZ1dMDpJu1cgobJyeS.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Trust Me, I’m a Doctor",
+      "url": "https://hollymoviehd.cc/trust-me-im-a-doctor-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/gUJezWJqMeeTH6rH91j9lzUfwPH.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Morena",
+      "url": "https://hollymoviehd.cc/morena-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/4qhYZwUqus2AFJ3Ht87TpYXAhao.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Tigang",
+      "url": "https://hollymoviehd.cc/tigang-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/AbFwRoUOvBYdMHV8nYGbvFY8CU0.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -226,51 +271,6 @@
       "title": "Holiday Ever After: A Disney World Wish Come True",
       "url": "https://hollymoviehd.cc/holiday-ever-after-a-disney-world-wish-come-true-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Gentle Monster",
-      "url": "https://hollymoviehd.cc/gentle-monster-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/tZg30lLnTwXFayKbVdgtk69zMim.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Big Girls Don’t Cry",
-      "url": "https://hollymoviehd.cc/big-girls-dont-cry-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/cuChyQhIhDvEBQqqszcAlBlw61H.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Extra Geography",
-      "url": "https://hollymoviehd.cc/extra-geography-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/yhHRpLhtaFXGYMsE5LuaRvZYs77.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Gamitan 2",
-      "url": "https://hollymoviehd.cc/gamitan-2-2026/",
-      "poster_url": "https://m.media-amazon.com/images/M/MV5BZGRjYzk4N2UtMzZkNC00YjIzLWExNzItNzFhMjMwZTM3NTBkXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Chinita",
-      "url": "https://hollymoviehd.cc/chinita-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/qY65DesGRbGxNgrxkK55sf8LPi6.jpg",
       "year": "2026",
       "quality": "HD"
     }

@@ -1,12 +1,27 @@
 {
   "source": "Anime",
   "source_url": "https://www.iq.com/wiki/id_id/ranking?channel=4&sort=4&type=1425950065128833%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B",
-  "generated_at": "2026-12-04T09:48:18.770012+00:00",
+  "generated_at": "2026-12-07T15:31:57.933704+00:00",
   "providers": [
     "iQIYI"
   ],
   "feed_errors": [],
   "items": [
+    {
+      "source": "Anime",
+      "source_type": "series",
+      "title": "咕咕嘎嘎安全小卫士",
+      "url": "https://www.iq.com/play/1btgfgznn2l?lang=id_id&utm_source=iq_ranking",
+      "poster_url": "https://pic1.iqiyipic.com/image/20261123/f6/b8/a_101758490_m_601_m1_390_540.jpg",
+      "year": null,
+      "quality": null,
+      "category": "Anime · iQIYI",
+      "country": "Japan / China",
+      "provider": "iQIYI",
+      "providers": [
+        "iQIYI"
+      ]
+    },
     {
       "source": "Anime",
       "source_type": "series",
@@ -291,24 +306,27 @@
       "providers": [
         "iQIYI"
       ]
-    },
-    {
-      "source": "Anime",
-      "source_type": "series",
-      "title": "恐龙大营救",
-      "url": "https://www.iq.com/play/1h6m4acdkqx?lang=id_id&utm_source=iq_ranking",
-      "poster_url": "https://pic3.iqiyipic.com/image/20261123/86/cc/a_101655603_m_601_m1_390_540.jpg",
-      "year": null,
-      "quality": null,
-      "category": "Anime · iQIYI",
-      "country": "Japan / China",
-      "provider": "iQIYI",
-      "providers": [
-        "iQIYI"
-      ]
     }
   ],
   "candidate_results": {
+    "https://www.iq.com/play/1btgfgznn2l?lang=id_id&utm_source=iq_ranking": {
+      "match": true,
+      "item": {
+        "source": "Anime",
+        "source_type": "series",
+        "title": "咕咕嘎嘎安全小卫士",
+        "url": "https://www.iq.com/play/1btgfgznn2l?lang=id_id&utm_source=iq_ranking",
+        "poster_url": "https://pic1.iqiyipic.com/image/20261123/f6/b8/a_101758490_m_601_m1_390_540.jpg",
+        "year": null,
+        "quality": null,
+        "category": "Anime · iQIYI",
+        "country": "Japan / China",
+        "provider": "iQIYI",
+        "providers": [
+          "iQIYI"
+        ]
+      }
+    },
     "https://www.iq.com/play/rjr2ielel9?lang=id_id&utm_source=iq_ranking": {
       "match": true,
       "item": {
@@ -641,24 +659,6 @@
         "title": "太空狼人杀：虚空航线",
         "url": "https://www.iq.com/play/1xee4q4letd?lang=id_id&utm_source=iq_ranking",
         "poster_url": "https://pic8.iqiyipic.com/image/20261015/95/b4/a_101668875_m_601_390_540.jpg",
-        "year": null,
-        "quality": null,
-        "category": "Anime · iQIYI",
-        "country": "Japan / China",
-        "provider": "iQIYI",
-        "providers": [
-          "iQIYI"
-        ]
-      }
-    },
-    "https://www.iq.com/play/1h6m4acdkqx?lang=id_id&utm_source=iq_ranking": {
-      "match": true,
-      "item": {
-        "source": "Anime",
-        "source_type": "series",
-        "title": "恐龙大营救",
-        "url": "https://www.iq.com/play/1h6m4acdkqx?lang=id_id&utm_source=iq_ranking",
-        "poster_url": "https://pic3.iqiyipic.com/image/20261123/86/cc/a_101655603_m_601_m1_390_540.jpg",
         "year": null,
         "quality": null,
         "category": "Anime · iQIYI",

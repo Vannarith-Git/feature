@@ -1,12 +1,27 @@
 {
   "source": "Chinese Martial Arts",
   "source_url": "https://www.iq.com/wiki/id_id/ranking?area=5485711420338533%3B%3B%3B%3B&channel=1&sort=4&type=7288980245968133",
-  "generated_at": "2026-11-09T10:27:06.767280+00:00",
+  "generated_at": "2026-12-07T15:32:02.001724+00:00",
   "providers": [
     "iQIYI"
   ],
   "feed_errors": [],
   "items": [
+    {
+      "source": "Chinese Martial Arts",
+      "source_type": "movie",
+      "title": "The Hairpin of the Rogue",
+      "url": "https://www.iq.com/play/hhuzors9d4?lang=id_id&utm_source=iq_ranking",
+      "poster_url": "https://pic6.iqiyipic.com/image/20231113/d9/30/v_172492046_m_601_m13_390_540.jpg",
+      "year": null,
+      "quality": null,
+      "category": "Chinese Martial Arts / Wuxia / Kung Fu · iQIYI",
+      "country": "China",
+      "provider": "iQIYI",
+      "providers": [
+        "iQIYI"
+      ]
+    },
     {
       "source": "Chinese Martial Arts",
       "source_type": "movie",
@@ -291,24 +306,27 @@
       "providers": [
         "iQIYI"
       ]
-    },
-    {
-      "source": "Chinese Martial Arts",
-      "source_type": "movie",
-      "title": "The Sword",
-      "url": "https://www.iq.com/play/kvh0c0076s?lang=id_id&utm_source=iq_ranking",
-      "poster_url": "https://pic0.iqiyipic.com/image/20260710/23/0d/v_204556947_m_601_zh-CN_390_540.jpg",
-      "year": null,
-      "quality": null,
-      "category": "Chinese Martial Arts / Wuxia / Kung Fu · iQIYI",
-      "country": "China",
-      "provider": "iQIYI",
-      "providers": [
-        "iQIYI"
-      ]
     }
   ],
   "candidate_results": {
+    "https://www.iq.com/play/hhuzors9d4?lang=id_id&utm_source=iq_ranking": {
+      "match": true,
+      "item": {
+        "source": "Chinese Martial Arts",
+        "source_type": "movie",
+        "title": "The Hairpin of the Rogue",
+        "url": "https://www.iq.com/play/hhuzors9d4?lang=id_id&utm_source=iq_ranking",
+        "poster_url": "https://pic6.iqiyipic.com/image/20231113/d9/30/v_172492046_m_601_m13_390_540.jpg",
+        "year": null,
+        "quality": null,
+        "category": "Chinese Martial Arts / Wuxia / Kung Fu · iQIYI",
+        "country": "China",
+        "provider": "iQIYI",
+        "providers": [
+          "iQIYI"
+        ]
+      }
+    },
     "https://www.iq.com/play/9q2qzub3xw?lang=id_id&utm_source=iq_ranking": {
       "match": true,
       "item": {
@@ -641,24 +659,6 @@
         "title": "Impasse Rescue",
         "url": "https://www.iq.com/play/1ws4pk66uwc?lang=id_id&utm_source=iq_ranking",
         "poster_url": "https://pic7.iqiyipic.com/image/20260710/9c/e7/v_204579853_m_601_zh-CN_390_540.jpg",
-        "year": null,
-        "quality": null,
-        "category": "Chinese Martial Arts / Wuxia / Kung Fu · iQIYI",
-        "country": "China",
-        "provider": "iQIYI",
-        "providers": [
-          "iQIYI"
-        ]
-      }
-    },
-    "https://www.iq.com/play/kvh0c0076s?lang=id_id&utm_source=iq_ranking": {
-      "match": true,
-      "item": {
-        "source": "Chinese Martial Arts",
-        "source_type": "movie",
-        "title": "The Sword",
-        "url": "https://www.iq.com/play/kvh0c0076s?lang=id_id&utm_source=iq_ranking",
-        "poster_url": "https://pic0.iqiyipic.com/image/20260710/23/0d/v_204556947_m_601_zh-CN_390_540.jpg",
         "year": null,
         "quality": null,
         "category": "Chinese Martial Arts / Wuxia / Kung Fu · iQIYI",
