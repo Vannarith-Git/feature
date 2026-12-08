@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-08T04:36:35.072040+00:00",
+  "generated_at": "2026-12-08T15:58:20.108694+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -9,30 +9,25 @@
     "KlikFilm",
     "Viu"
   ],
-  "provider_errors": [
-    "Netflix: HTTPError",
-    "Prime Video: HTTPError",
-    "Catchplay: HTTPError",
-    "KlikFilm: HTTPError",
-    "Viu: HTTPError"
+  "provider_errors": [],
+  "items": [
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "Bloodlust Beauty",
+      "url": "https://www.justwatch.com/id/movie/bloodlust-beauty",
+      "poster_url": "https://images.justwatch.com/poster/326150080/s332/bloodlust-beauty.jpg",
+      "year": "2019",
+      "quality": null,
+      "category": "Drama, Horror, Mystery & Thriller",
+      "country": "Indonesia",
+      "providers": [
+        "Netflix"
+      ],
+      "provider": "Netflix"
+    }
   ],
-  "items": [],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/a-sunday-at-105": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-24T01:54:05.607198+00:00"
-    },
-    "https://www.justwatch.com/id/movie/i-hate-found-footage": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-24T01:54:05.607198+00:00"
-    },
-    "https://www.justwatch.com/id/movie/paper-daughter": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-24T11:58:32.369936+00:00"
-    },
     "https://www.justwatch.com/id/movie/justine-2016": {
       "match": false,
       "item": null,
@@ -1487,6 +1482,21 @@
       "match": false,
       "item": null,
       "checked_at": "2026-12-06T16:45:05.496197+00:00"
+    },
+    "https://www.justwatch.com/id/movie/under-the-shadow": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-08T15:58:20.108694+00:00"
+    },
+    "https://www.justwatch.com/id/movie/the-woman-in-the-yard": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-08T15:58:20.108694+00:00"
+    },
+    "https://www.justwatch.com/id/movie/clayface": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-08T15:58:20.108694+00:00"
     }
   }
 }
