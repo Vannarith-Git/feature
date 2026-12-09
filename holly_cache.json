@@ -2,8 +2,53 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-07T15:31:23.455145+00:00",
+  "generated_at": "2026-12-09T01:46:47.607158+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Semolina Pilchard",
+      "url": "https://hollymoviehd.cc/semolina-pilchard-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/8LbBoZyE9bgB7KlMnGJnobFnlYr.jpg",
+      "year": "2026",
+      "quality": "BluRay"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "How to Rob a Bank",
+      "url": "https://hollymoviehd.cc/how-to-rob-a-bank-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Drummer Boy",
+      "url": "https://hollymoviehd.cc/drummer-boy-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Klara and the Sun",
+      "url": "https://hollymoviehd.cc/klara-and-the-sun-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Wildwood",
+      "url": "https://hollymoviehd.cc/wildwood-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -226,51 +271,6 @@
       "title": "Return to Santa",
       "url": "https://hollymoviehd.cc/return-to-santa-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/70yi4LfdrJHnwA6lte8cNmsoWrD.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "The Christmas Eve Feast",
-      "url": "https://hollymoviehd.cc/the-christmas-eve-feast-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/7l7XSkSJWO5Ajb2faaqfamcxy0A.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "The Influencer Project",
-      "url": "https://hollymoviehd.cc/the-influencer-project-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/3yolfJrhMf8XvfKVlBB6Zetn2wS.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Christmas Delivered",
-      "url": "https://hollymoviehd.cc/christmas-delivered-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/nqaVaz8wTUwV2UNjjxJ46CjEaqV.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "The Samurai and the Prisoner",
-      "url": "https://hollymoviehd.cc/the-samurai-and-the-prisoner-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/1GWVlPM1v6k84LsmDkfDzLlGf0O.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Holiday Ever After: A Disney World Wish Come True",
-      "url": "https://hollymoviehd.cc/holiday-ever-after-a-disney-world-wish-come-true-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
       "year": "2026",
       "quality": "HD"
     }
