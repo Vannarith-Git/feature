@@ -2,8 +2,17 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-09T01:46:47.607158+00:00",
+  "generated_at": "2026-12-10T04:43:24.657629+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "NAZA",
+      "url": "https://hollymoviehd.cc/naza-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -262,15 +271,6 @@
       "title": "The Most Wonderful Secret",
       "url": "https://hollymoviehd.cc/the-most-wonderful-secret-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/mNMvG02DQaJ4cqcqIaVoGzPzEb3.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Return to Santa",
-      "url": "https://hollymoviehd.cc/return-to-santa-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/70yi4LfdrJHnwA6lte8cNmsoWrD.jpg",
       "year": "2026",
       "quality": "HD"
     }

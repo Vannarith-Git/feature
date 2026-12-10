@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-08T15:58:20.108694+00:00",
+  "generated_at": "2026-12-10T04:44:00.181026+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -14,12 +14,12 @@
     {
       "source": "Indonesian Horror",
       "source_type": "movie",
-      "title": "Bloodlust Beauty",
-      "url": "https://www.justwatch.com/id/movie/bloodlust-beauty",
-      "poster_url": "https://images.justwatch.com/poster/326150080/s332/bloodlust-beauty.jpg",
-      "year": "2019",
-      "quality": null,
-      "category": "Drama, Horror, Mystery & Thriller",
+      "title": "Cek Khodam",
+      "url": "https://www.justwatch.com/id/movie/cek-khodam",
+      "poster_url": "https://images.justwatch.com/poster/345948590/s332/cek-khodam.jpg",
+      "year": "2026",
+      "quality": "4K",
+      "category": "Comedy, Horror",
       "country": "Indonesia",
       "providers": [
         "Netflix"
@@ -28,21 +28,6 @@
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/justine-2016": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-24T11:58:32.369936+00:00"
-    },
-    "https://www.justwatch.com/id/movie/saina": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-24T11:58:32.369936+00:00"
-    },
-    "https://www.justwatch.com/id/movie/paralyzed-by-hope-the-maria-bamford-story": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-24T11:58:32.369936+00:00"
-    },
     "https://www.justwatch.com/id/movie/star-trek": {
       "match": false,
       "item": null,
@@ -1497,6 +1482,31 @@
       "match": false,
       "item": null,
       "checked_at": "2026-12-08T15:58:20.108694+00:00"
+    },
+    "https://www.justwatch.com/id/movie/krampus": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-10T04:44:00.181026+00:00"
+    },
+    "https://www.justwatch.com/id/movie/cek-khodam": {
+      "match": true,
+      "item": {
+        "source": "Indonesian Horror",
+        "source_type": "movie",
+        "title": "Cek Khodam",
+        "url": "https://www.justwatch.com/id/movie/cek-khodam",
+        "poster_url": "https://images.justwatch.com/poster/345948590/s332/cek-khodam.jpg",
+        "year": "2026",
+        "quality": "4K",
+        "category": "Comedy, Horror",
+        "country": "Indonesia"
+      },
+      "checked_at": "2026-12-10T04:44:00.181026+00:00"
+    },
+    "https://www.justwatch.com/id/movie/virtuous-women": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-10T04:44:00.181026+00:00"
     }
   }
 }
