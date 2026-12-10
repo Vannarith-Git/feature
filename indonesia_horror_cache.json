@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-10T04:44:00.181026+00:00",
+  "generated_at": "2026-12-10T20:20:28.452040+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -28,36 +28,6 @@
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/star-trek": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-24T11:58:32.369936+00:00"
-    },
-    "https://www.justwatch.com/id/movie/you-me-and-tuscany": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-24T11:58:32.369936+00:00"
-    },
-    "https://www.justwatch.com/id/movie/ghost-writer-2": {
-      "match": true,
-      "item": {
-        "source": "Indonesian Horror",
-        "source_type": "movie",
-        "title": "Ghost Writer 2",
-        "url": "https://www.justwatch.com/id/movie/ghost-writer-2",
-        "poster_url": "https://images.justwatch.com/poster/292707852/s332/ghost-writer-2.jpg",
-        "year": "2022",
-        "quality": "HD",
-        "category": "Comedy, Drama, Horror",
-        "country": "Indonesia"
-      },
-      "checked_at": "2026-10-24T21:10:16.128517+00:00"
-    },
-    "https://www.justwatch.com/id/movie/it-exists": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-24T21:10:16.128517+00:00"
-    },
     "https://www.justwatch.com/id/movie/haternet": {
       "match": false,
       "item": null,
@@ -1507,6 +1477,26 @@
       "match": false,
       "item": null,
       "checked_at": "2026-12-10T04:44:00.181026+00:00"
+    },
+    "https://www.justwatch.com/id/movie/the-ultimate-gift": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-10T20:20:28.452040+00:00"
+    },
+    "https://www.justwatch.com/id/movie/nayyi-navelli": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-10T20:20:28.452040+00:00"
+    },
+    "https://www.justwatch.com/id/movie/ill-see-you-in-my-dreams": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-10T20:20:28.452040+00:00"
+    },
+    "https://www.justwatch.com/id/movie/teen-spirit-2019": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-10T20:20:28.452040+00:00"
     }
   }
 }

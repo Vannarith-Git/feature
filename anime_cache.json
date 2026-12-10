@@ -1,12 +1,57 @@
 {
   "source": "Anime",
   "source_url": "https://www.iq.com/wiki/id_id/ranking?channel=4&sort=4&type=1425950065128833%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B",
-  "generated_at": "2026-12-07T15:31:57.933704+00:00",
+  "generated_at": "2026-12-10T20:20:52.424261+00:00",
   "providers": [
     "iQIYI"
   ],
   "feed_errors": [],
   "items": [
+    {
+      "source": "Anime",
+      "source_type": "series",
+      "title": "咕嘎 Doro・不怕不怕",
+      "url": "https://www.iq.com/play/26budlujyt1?lang=id_id&utm_source=iq_ranking",
+      "poster_url": "https://pic3.iqiyipic.com/image/20261125/f7/49/a_101781272_m_601_m1_390_540.jpg",
+      "year": null,
+      "quality": null,
+      "category": "Anime · iQIYI",
+      "country": "Japan / China",
+      "provider": "iQIYI",
+      "providers": [
+        "iQIYI"
+      ]
+    },
+    {
+      "source": "Anime",
+      "source_type": "series",
+      "title": "工程车宝宝启蒙园",
+      "url": "https://www.iq.com/play/249m6joa1mh?lang=id_id&utm_source=iq_ranking",
+      "poster_url": "https://pic2.iqiyipic.com/image/20261125/d5/38/a_101708241_m_601_m1_390_540.jpg",
+      "year": null,
+      "quality": null,
+      "category": "Anime · iQIYI",
+      "country": "Japan / China",
+      "provider": "iQIYI",
+      "providers": [
+        "iQIYI"
+      ]
+    },
+    {
+      "source": "Anime",
+      "source_type": "series",
+      "title": "咕咕嘎嘎和doro萌趣日常",
+      "url": "https://www.iq.com/play/q1r8oxaq09?lang=id_id&utm_source=iq_ranking",
+      "poster_url": "https://pic7.iqiyipic.com/image/20261209/d2/60/a_101804504_m_601_m1_390_540.jpg",
+      "year": null,
+      "quality": null,
+      "category": "Anime · iQIYI",
+      "country": "Japan / China",
+      "provider": "iQIYI",
+      "providers": [
+        "iQIYI"
+      ]
+    },
     {
       "source": "Anime",
       "source_type": "series",
@@ -261,54 +306,63 @@
       "providers": [
         "iQIYI"
       ]
-    },
-    {
-      "source": "Anime",
-      "source_type": "series",
-      "title": "星梦少女安娜的奇趣日常",
-      "url": "https://www.iq.com/play/1f7yemxzi99?lang=id_id&utm_source=iq_ranking",
-      "poster_url": "https://pic1.iqiyipic.com/image/20261029/e1/d6/a_101729078_m_601_390_540.jpg",
-      "year": null,
-      "quality": null,
-      "category": "Anime · iQIYI",
-      "country": "Japan / China",
-      "provider": "iQIYI",
-      "providers": [
-        "iQIYI"
-      ]
-    },
-    {
-      "source": "Anime",
-      "source_type": "series",
-      "title": "植物大战僵尸：冰雪节日保卫战",
-      "url": "https://www.iq.com/play/24carad4exx?lang=id_id&utm_source=iq_ranking",
-      "poster_url": "https://pic9.iqiyipic.com/image/20261017/7d/d9/a_101676277_m_601_390_540.jpg",
-      "year": null,
-      "quality": null,
-      "category": "Anime · iQIYI",
-      "country": "Japan / China",
-      "provider": "iQIYI",
-      "providers": [
-        "iQIYI"
-      ]
-    },
-    {
-      "source": "Anime",
-      "source_type": "series",
-      "title": "太空狼人杀：虚空航线",
-      "url": "https://www.iq.com/play/1xee4q4letd?lang=id_id&utm_source=iq_ranking",
-      "poster_url": "https://pic8.iqiyipic.com/image/20261015/95/b4/a_101668875_m_601_390_540.jpg",
-      "year": null,
-      "quality": null,
-      "category": "Anime · iQIYI",
-      "country": "Japan / China",
-      "provider": "iQIYI",
-      "providers": [
-        "iQIYI"
-      ]
     }
   ],
   "candidate_results": {
+    "https://www.iq.com/play/26budlujyt1?lang=id_id&utm_source=iq_ranking": {
+      "match": true,
+      "item": {
+        "source": "Anime",
+        "source_type": "series",
+        "title": "咕嘎 Doro・不怕不怕",
+        "url": "https://www.iq.com/play/26budlujyt1?lang=id_id&utm_source=iq_ranking",
+        "poster_url": "https://pic3.iqiyipic.com/image/20261125/f7/49/a_101781272_m_601_m1_390_540.jpg",
+        "year": null,
+        "quality": null,
+        "category": "Anime · iQIYI",
+        "country": "Japan / China",
+        "provider": "iQIYI",
+        "providers": [
+          "iQIYI"
+        ]
+      }
+    },
+    "https://www.iq.com/play/249m6joa1mh?lang=id_id&utm_source=iq_ranking": {
+      "match": true,
+      "item": {
+        "source": "Anime",
+        "source_type": "series",
+        "title": "工程车宝宝启蒙园",
+        "url": "https://www.iq.com/play/249m6joa1mh?lang=id_id&utm_source=iq_ranking",
+        "poster_url": "https://pic2.iqiyipic.com/image/20261125/d5/38/a_101708241_m_601_m1_390_540.jpg",
+        "year": null,
+        "quality": null,
+        "category": "Anime · iQIYI",
+        "country": "Japan / China",
+        "provider": "iQIYI",
+        "providers": [
+          "iQIYI"
+        ]
+      }
+    },
+    "https://www.iq.com/play/q1r8oxaq09?lang=id_id&utm_source=iq_ranking": {
+      "match": true,
+      "item": {
+        "source": "Anime",
+        "source_type": "series",
+        "title": "咕咕嘎嘎和doro萌趣日常",
+        "url": "https://www.iq.com/play/q1r8oxaq09?lang=id_id&utm_source=iq_ranking",
+        "poster_url": "https://pic7.iqiyipic.com/image/20261209/d2/60/a_101804504_m_601_m1_390_540.jpg",
+        "year": null,
+        "quality": null,
+        "category": "Anime · iQIYI",
+        "country": "Japan / China",
+        "provider": "iQIYI",
+        "providers": [
+          "iQIYI"
+        ]
+      }
+    },
     "https://www.iq.com/play/1btgfgznn2l?lang=id_id&utm_source=iq_ranking": {
       "match": true,
       "item": {
@@ -605,60 +659,6 @@
         "title": "光之勇士城市守护记",
         "url": "https://www.iq.com/play/1ig21ccb9bt?lang=id_id&utm_source=iq_ranking",
         "poster_url": "https://pic6.iqiyipic.com/image/20261124/91/3e/a_101424578_m_601_m1_390_540.jpg",
-        "year": null,
-        "quality": null,
-        "category": "Anime · iQIYI",
-        "country": "Japan / China",
-        "provider": "iQIYI",
-        "providers": [
-          "iQIYI"
-        ]
-      }
-    },
-    "https://www.iq.com/play/1f7yemxzi99?lang=id_id&utm_source=iq_ranking": {
-      "match": true,
-      "item": {
-        "source": "Anime",
-        "source_type": "series",
-        "title": "星梦少女安娜的奇趣日常",
-        "url": "https://www.iq.com/play/1f7yemxzi99?lang=id_id&utm_source=iq_ranking",
-        "poster_url": "https://pic1.iqiyipic.com/image/20261029/e1/d6/a_101729078_m_601_390_540.jpg",
-        "year": null,
-        "quality": null,
-        "category": "Anime · iQIYI",
-        "country": "Japan / China",
-        "provider": "iQIYI",
-        "providers": [
-          "iQIYI"
-        ]
-      }
-    },
-    "https://www.iq.com/play/24carad4exx?lang=id_id&utm_source=iq_ranking": {
-      "match": true,
-      "item": {
-        "source": "Anime",
-        "source_type": "series",
-        "title": "植物大战僵尸：冰雪节日保卫战",
-        "url": "https://www.iq.com/play/24carad4exx?lang=id_id&utm_source=iq_ranking",
-        "poster_url": "https://pic9.iqiyipic.com/image/20261017/7d/d9/a_101676277_m_601_390_540.jpg",
-        "year": null,
-        "quality": null,
-        "category": "Anime · iQIYI",
-        "country": "Japan / China",
-        "provider": "iQIYI",
-        "providers": [
-          "iQIYI"
-        ]
-      }
-    },
-    "https://www.iq.com/play/1xee4q4letd?lang=id_id&utm_source=iq_ranking": {
-      "match": true,
-      "item": {
-        "source": "Anime",
-        "source_type": "series",
-        "title": "太空狼人杀：虚空航线",
-        "url": "https://www.iq.com/play/1xee4q4letd?lang=id_id&utm_source=iq_ranking",
-        "poster_url": "https://pic8.iqiyipic.com/image/20261015/95/b4/a_101668875_m_601_390_540.jpg",
         "year": null,
         "quality": null,
         "category": "Anime · iQIYI",
