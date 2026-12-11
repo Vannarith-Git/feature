@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-10T20:20:28.452040+00:00",
+  "generated_at": "2026-12-11T10:29:08.203248+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -25,29 +25,39 @@
         "Netflix"
       ],
       "provider": "Netflix"
+    },
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "Fireworks",
+      "url": "https://www.justwatch.com/id/movie/fireworks",
+      "poster_url": "https://images.justwatch.com/poster/323419746/s332/fireworks.jpg",
+      "year": "2023",
+      "quality": "HD",
+      "category": "Drama, Mystery & Thriller, Science-Fiction",
+      "country": "Indonesia",
+      "providers": [
+        "KlikFilm"
+      ],
+      "provider": "KlikFilm"
+    },
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "The Female Followers of the Devil",
+      "url": "https://www.justwatch.com/id/movie/para-betina-pengikut-iblis",
+      "poster_url": "https://images.justwatch.com/poster/320576313/s332/para-betina-pengikut-iblis.jpg",
+      "year": "2023",
+      "quality": "HD",
+      "category": "Horror, Mystery & Thriller",
+      "country": "Indonesia",
+      "providers": [
+        "KlikFilm"
+      ],
+      "provider": "KlikFilm"
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/haternet": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-25T06:28:09.936968+00:00"
-    },
-    "https://www.justwatch.com/id/movie/money-train": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-25T06:28:09.936968+00:00"
-    },
-    "https://www.justwatch.com/id/movie/chum-2014": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-25T06:28:09.936968+00:00"
-    },
-    "https://www.justwatch.com/id/movie/xianglians-room": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-25T06:28:09.936968+00:00"
-    },
     "https://www.justwatch.com/id/movie/irene-williams-queen-of-lincoln-road": {
       "match": false,
       "item": null,
@@ -1497,6 +1507,46 @@
       "match": false,
       "item": null,
       "checked_at": "2026-12-10T20:20:28.452040+00:00"
+    },
+    "https://www.justwatch.com/id/movie/hotel-mumbai": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-11T10:29:08.203248+00:00"
+    },
+    "https://www.justwatch.com/id/movie/pawn-sacrifice": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-11T10:29:08.203248+00:00"
+    },
+    "https://www.justwatch.com/id/movie/para-betina-pengikut-iblis": {
+      "match": true,
+      "item": {
+        "source": "Indonesian Horror",
+        "source_type": "movie",
+        "title": "The Female Followers of the Devil",
+        "url": "https://www.justwatch.com/id/movie/para-betina-pengikut-iblis",
+        "poster_url": "https://images.justwatch.com/poster/320576313/s332/para-betina-pengikut-iblis.jpg",
+        "year": "2023",
+        "quality": "HD",
+        "category": "Horror, Mystery & Thriller",
+        "country": "Indonesia"
+      },
+      "checked_at": "2026-12-11T10:29:08.203248+00:00"
+    },
+    "https://www.justwatch.com/id/movie/fireworks": {
+      "match": true,
+      "item": {
+        "source": "Indonesian Horror",
+        "source_type": "movie",
+        "title": "Fireworks",
+        "url": "https://www.justwatch.com/id/movie/fireworks",
+        "poster_url": "https://images.justwatch.com/poster/323419746/s332/fireworks.jpg",
+        "year": "2023",
+        "quality": "HD",
+        "category": "Drama, Mystery & Thriller, Science-Fiction",
+        "country": "Indonesia"
+      },
+      "checked_at": "2026-12-11T10:29:08.203248+00:00"
     }
   }
 }

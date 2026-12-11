@@ -2,8 +2,26 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-10T04:43:24.657629+00:00",
+  "generated_at": "2026-12-11T10:28:35.128077+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Bad Day",
+      "url": "https://hollymoviehd.cc/bad-day-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Big Baby",
+      "url": "https://hollymoviehd.cc/big-baby-2025/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/7psYxnfWGwNCJvGLFOYQ197lXW5.jpg",
+      "year": "2025",
+      "quality": "BluRay"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -253,24 +271,6 @@
       "title": "Checking Inn for Christmas",
       "url": "https://hollymoviehd.cc/checking-inn-for-christmas-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/tfmKg7ish76aNHiymy82lRsziQ5.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Laplap",
-      "url": "https://hollymoviehd.cc/laplap-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/gOA7QL1bhlSFAoEps2Er88Qsh9p.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "The Most Wonderful Secret",
-      "url": "https://hollymoviehd.cc/the-most-wonderful-secret-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/mNMvG02DQaJ4cqcqIaVoGzPzEb3.jpg",
       "year": "2026",
       "quality": "HD"
     }
