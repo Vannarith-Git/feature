@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-11T10:29:08.203248+00:00",
+  "generated_at": "2026-12-12T03:40:46.132910+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -58,11 +58,6 @@
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/irene-williams-queen-of-lincoln-road": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-25T06:28:09.936968+00:00"
-    },
     "https://www.justwatch.com/id/movie/beware-the-box-folk": {
       "match": false,
       "item": null,
@@ -1547,6 +1542,11 @@
         "country": "Indonesia"
       },
       "checked_at": "2026-12-11T10:29:08.203248+00:00"
+    },
+    "https://www.justwatch.com/id/movie/john-doe": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-12T03:40:46.132910+00:00"
     }
   }
 }

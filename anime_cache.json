@@ -1,12 +1,42 @@
 {
   "source": "Anime",
   "source_url": "https://www.iq.com/wiki/id_id/ranking?channel=4&sort=4&type=1425950065128833%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B",
-  "generated_at": "2026-12-11T10:29:37.999558+00:00",
+  "generated_at": "2026-12-12T03:40:54.428492+00:00",
   "providers": [
     "iQIYI"
   ],
   "feed_errors": [],
   "items": [
+    {
+      "source": "Anime",
+      "source_type": "series",
+      "title": "萌鸡深海寻花",
+      "url": "https://www.iq.com/play/1ytul9oroip?lang=id_id&utm_source=iq_ranking",
+      "poster_url": "https://pic2.iqiyipic.com/image/20261211/07/bd/a_101708519_m_601_m2_390_540.jpg",
+      "year": null,
+      "quality": null,
+      "category": "Anime · iQIYI",
+      "country": "Japan / China",
+      "provider": "iQIYI",
+      "providers": [
+        "iQIYI"
+      ]
+    },
+    {
+      "source": "Anime",
+      "source_type": "series",
+      "title": "萌鸡四时寻趣",
+      "url": "https://www.iq.com/play/13xlepskxi5?lang=id_id&utm_source=iq_ranking",
+      "poster_url": "https://pic7.iqiyipic.com/image/20261211/62/eb/a_101708536_m_601_m2_390_540.jpg",
+      "year": null,
+      "quality": null,
+      "category": "Anime · iQIYI",
+      "country": "Japan / China",
+      "provider": "iQIYI",
+      "providers": [
+        "iQIYI"
+      ]
+    },
     {
       "source": "Anime",
       "source_type": "series",
@@ -237,7 +267,7 @@
       "source_type": "series",
       "title": "马里奥索尼克冷热大闯关",
       "url": "https://www.iq.com/play/1mb3m08m8o1?lang=id_id&utm_source=iq_ranking",
-      "poster_url": "https://pic7.iqiyipic.com/image/20261030/01/ed/a_101736362_m_601_390_540.jpg",
+      "poster_url": "https://pic7.iqiyipic.com/image/20261204/01/ed/a_101736362_m_601_m1_390_540.jpg",
       "year": null,
       "quality": null,
       "category": "Anime · iQIYI",
@@ -276,39 +306,45 @@
       "providers": [
         "iQIYI"
       ]
-    },
-    {
-      "source": "Anime",
-      "source_type": "series",
-      "title": "小食客美味秘密计划",
-      "url": "https://www.iq.com/play/1e5jml4ywtl?lang=id_id&utm_source=iq_ranking",
-      "poster_url": "https://pic6.iqiyipic.com/image/20261030/7b/7a/a_101733258_m_601_390_540.jpg",
-      "year": null,
-      "quality": null,
-      "category": "Anime · iQIYI",
-      "country": "Japan / China",
-      "provider": "iQIYI",
-      "providers": [
-        "iQIYI"
-      ]
-    },
-    {
-      "source": "Anime",
-      "source_type": "series",
-      "title": "光之勇士城市守护记",
-      "url": "https://www.iq.com/play/1ig21ccb9bt?lang=id_id&utm_source=iq_ranking",
-      "poster_url": "https://pic6.iqiyipic.com/image/20261124/91/3e/a_101424578_m_601_m1_390_540.jpg",
-      "year": null,
-      "quality": null,
-      "category": "Anime · iQIYI",
-      "country": "Japan / China",
-      "provider": "iQIYI",
-      "providers": [
-        "iQIYI"
-      ]
     }
   ],
   "candidate_results": {
+    "https://www.iq.com/play/1ytul9oroip?lang=id_id&utm_source=iq_ranking": {
+      "match": true,
+      "item": {
+        "source": "Anime",
+        "source_type": "series",
+        "title": "萌鸡深海寻花",
+        "url": "https://www.iq.com/play/1ytul9oroip?lang=id_id&utm_source=iq_ranking",
+        "poster_url": "https://pic2.iqiyipic.com/image/20261211/07/bd/a_101708519_m_601_m2_390_540.jpg",
+        "year": null,
+        "quality": null,
+        "category": "Anime · iQIYI",
+        "country": "Japan / China",
+        "provider": "iQIYI",
+        "providers": [
+          "iQIYI"
+        ]
+      }
+    },
+    "https://www.iq.com/play/13xlepskxi5?lang=id_id&utm_source=iq_ranking": {
+      "match": true,
+      "item": {
+        "source": "Anime",
+        "source_type": "series",
+        "title": "萌鸡四时寻趣",
+        "url": "https://www.iq.com/play/13xlepskxi5?lang=id_id&utm_source=iq_ranking",
+        "poster_url": "https://pic7.iqiyipic.com/image/20261211/62/eb/a_101708536_m_601_m2_390_540.jpg",
+        "year": null,
+        "quality": null,
+        "category": "Anime · iQIYI",
+        "country": "Japan / China",
+        "provider": "iQIYI",
+        "providers": [
+          "iQIYI"
+        ]
+      }
+    },
     "https://www.iq.com/play/26budlujyt1?lang=id_id&utm_source=iq_ranking": {
       "match": true,
       "item": {
@@ -586,7 +622,7 @@
         "source_type": "series",
         "title": "马里奥索尼克冷热大闯关",
         "url": "https://www.iq.com/play/1mb3m08m8o1?lang=id_id&utm_source=iq_ranking",
-        "poster_url": "https://pic7.iqiyipic.com/image/20261030/01/ed/a_101736362_m_601_390_540.jpg",
+        "poster_url": "https://pic7.iqiyipic.com/image/20261204/01/ed/a_101736362_m_601_m1_390_540.jpg",
         "year": null,
         "quality": null,
         "category": "Anime · iQIYI",
@@ -623,42 +659,6 @@
         "title": "植物小分队：趣味攻防大对决",
         "url": "https://www.iq.com/play/28j7kjwnr5p?lang=id_id&utm_source=iq_ranking",
         "poster_url": "https://pic2.iqiyipic.com/image/20261204/f0/b4/a_101674771_m_601_m1_390_540.jpg",
-        "year": null,
-        "quality": null,
-        "category": "Anime · iQIYI",
-        "country": "Japan / China",
-        "provider": "iQIYI",
-        "providers": [
-          "iQIYI"
-        ]
-      }
-    },
-    "https://www.iq.com/play/1e5jml4ywtl?lang=id_id&utm_source=iq_ranking": {
-      "match": true,
-      "item": {
-        "source": "Anime",
-        "source_type": "series",
-        "title": "小食客美味秘密计划",
-        "url": "https://www.iq.com/play/1e5jml4ywtl?lang=id_id&utm_source=iq_ranking",
-        "poster_url": "https://pic6.iqiyipic.com/image/20261030/7b/7a/a_101733258_m_601_390_540.jpg",
-        "year": null,
-        "quality": null,
-        "category": "Anime · iQIYI",
-        "country": "Japan / China",
-        "provider": "iQIYI",
-        "providers": [
-          "iQIYI"
-        ]
-      }
-    },
-    "https://www.iq.com/play/1ig21ccb9bt?lang=id_id&utm_source=iq_ranking": {
-      "match": true,
-      "item": {
-        "source": "Anime",
-        "source_type": "series",
-        "title": "光之勇士城市守护记",
-        "url": "https://www.iq.com/play/1ig21ccb9bt?lang=id_id&utm_source=iq_ranking",
-        "poster_url": "https://pic6.iqiyipic.com/image/20261124/91/3e/a_101424578_m_601_m1_390_540.jpg",
         "year": null,
         "quality": null,
         "category": "Anime · iQIYI",
