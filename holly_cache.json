@@ -2,8 +2,17 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-12T18:58:14.439949+00:00",
+  "generated_at": "2026-12-13T23:41:51.176264+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Snow Globe Town",
+      "url": "https://hollymoviehd.cc/snow-globe-town-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/fpAE3b9ec4USGyT7oKRFV0whZpP.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -262,15 +271,6 @@
       "title": "Snowbody Like You",
       "url": "https://hollymoviehd.cc/snowbody-like-you-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/nmO4mODklY2h2xyNuMiRKEYXuM5.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Whalefall",
-      "url": "https://hollymoviehd.cc/whalefall-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
       "year": "2026",
       "quality": "HD"
     }
