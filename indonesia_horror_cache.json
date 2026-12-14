@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-13T23:42:27.652668+00:00",
+  "generated_at": "2026-12-14T11:02:01.460593+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -11,21 +11,6 @@
   ],
   "provider_errors": [],
   "items": [
-    {
-      "source": "Indonesian Horror",
-      "source_type": "movie",
-      "title": "Cek Khodam",
-      "url": "https://www.justwatch.com/id/movie/cek-khodam",
-      "poster_url": "https://images.justwatch.com/poster/345948590/s332/cek-khodam.jpg",
-      "year": "2026",
-      "quality": "4K",
-      "category": "Comedy, Horror",
-      "country": "Indonesia",
-      "providers": [
-        "Netflix"
-      ],
-      "provider": "Netflix"
-    },
     {
       "source": "Indonesian Horror",
       "source_type": "movie",
