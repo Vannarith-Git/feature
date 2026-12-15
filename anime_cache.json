@@ -1,12 +1,42 @@
 {
   "source": "Anime",
   "source_url": "https://www.iq.com/wiki/id_id/ranking?channel=4&sort=4&type=1425950065128833%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B",
-  "generated_at": "2026-12-14T11:02:03.080057+00:00",
+  "generated_at": "2026-12-15T08:34:00.946070+00:00",
   "providers": [
     "iQIYI"
   ],
   "feed_errors": [],
   "items": [
+    {
+      "source": "Anime",
+      "source_type": "series",
+      "title": "我的世界：机甲修理小队",
+      "url": "https://www.iq.com/play/1m67tm6kk31?lang=id_id&utm_source=iq_ranking",
+      "poster_url": "https://pic1.iqiyipic.com/image/20261103/5e/62/a_101755598_m_601_390_540.jpg",
+      "year": null,
+      "quality": null,
+      "category": "Anime · iQIYI",
+      "country": "Japan / China",
+      "provider": "iQIYI",
+      "providers": [
+        "iQIYI"
+      ]
+    },
+    {
+      "source": "Anime",
+      "source_type": "series",
+      "title": "MC 僵尸体能大挑战",
+      "url": "https://www.iq.com/play/1w23ctb4dm9?lang=id_id&utm_source=iq_ranking",
+      "poster_url": "https://pic5.iqiyipic.com/image/20261103/74/a3/a_101755628_m_601_390_540.jpg",
+      "year": null,
+      "quality": null,
+      "category": "Anime · iQIYI",
+      "country": "Japan / China",
+      "provider": "iQIYI",
+      "providers": [
+        "iQIYI"
+      ]
+    },
     {
       "source": "Anime",
       "source_type": "series",
@@ -276,39 +306,45 @@
       "providers": [
         "iQIYI"
       ]
-    },
-    {
-      "source": "Anime",
-      "source_type": "series",
-      "title": "马里奥索尼克冷热大闯关",
-      "url": "https://www.iq.com/play/1mb3m08m8o1?lang=id_id&utm_source=iq_ranking",
-      "poster_url": "https://pic7.iqiyipic.com/image/20261204/01/ed/a_101736362_m_601_m1_390_540.jpg",
-      "year": null,
-      "quality": null,
-      "category": "Anime · iQIYI",
-      "country": "Japan / China",
-      "provider": "iQIYI",
-      "providers": [
-        "iQIYI"
-      ]
-    },
-    {
-      "source": "Anime",
-      "source_type": "series",
-      "title": "便利店美食欢乐品尝记",
-      "url": "https://www.iq.com/play/29p9ij2w4td?lang=id_id&utm_source=iq_ranking",
-      "poster_url": "https://pic3.iqiyipic.com/image/20261124/84/8e/a_101655681_m_601_m1_390_540.jpg",
-      "year": null,
-      "quality": null,
-      "category": "Anime · iQIYI",
-      "country": "Japan / China",
-      "provider": "iQIYI",
-      "providers": [
-        "iQIYI"
-      ]
     }
   ],
   "candidate_results": {
+    "https://www.iq.com/play/1m67tm6kk31?lang=id_id&utm_source=iq_ranking": {
+      "match": true,
+      "item": {
+        "source": "Anime",
+        "source_type": "series",
+        "title": "我的世界：机甲修理小队",
+        "url": "https://www.iq.com/play/1m67tm6kk31?lang=id_id&utm_source=iq_ranking",
+        "poster_url": "https://pic1.iqiyipic.com/image/20261103/5e/62/a_101755598_m_601_390_540.jpg",
+        "year": null,
+        "quality": null,
+        "category": "Anime · iQIYI",
+        "country": "Japan / China",
+        "provider": "iQIYI",
+        "providers": [
+          "iQIYI"
+        ]
+      }
+    },
+    "https://www.iq.com/play/1w23ctb4dm9?lang=id_id&utm_source=iq_ranking": {
+      "match": true,
+      "item": {
+        "source": "Anime",
+        "source_type": "series",
+        "title": "MC 僵尸体能大挑战",
+        "url": "https://www.iq.com/play/1w23ctb4dm9?lang=id_id&utm_source=iq_ranking",
+        "poster_url": "https://pic5.iqiyipic.com/image/20261103/74/a3/a_101755628_m_601_390_540.jpg",
+        "year": null,
+        "quality": null,
+        "category": "Anime · iQIYI",
+        "country": "Japan / China",
+        "provider": "iQIYI",
+        "providers": [
+          "iQIYI"
+        ]
+      }
+    },
     "https://www.iq.com/play/1go49n1fvzh?lang=id_id&utm_source=iq_ranking": {
       "match": true,
       "item": {
@@ -623,42 +659,6 @@
         "title": "咕咕嘎嘎之细菌大作战",
         "url": "https://www.iq.com/play/1z60gfysbt1?lang=id_id&utm_source=iq_ranking",
         "poster_url": "https://pic8.iqiyipic.com/image/20261119/2a/81/a_101801218_m_601_m1_390_540.jpg",
-        "year": null,
-        "quality": null,
-        "category": "Anime · iQIYI",
-        "country": "Japan / China",
-        "provider": "iQIYI",
-        "providers": [
-          "iQIYI"
-        ]
-      }
-    },
-    "https://www.iq.com/play/1mb3m08m8o1?lang=id_id&utm_source=iq_ranking": {
-      "match": true,
-      "item": {
-        "source": "Anime",
-        "source_type": "series",
-        "title": "马里奥索尼克冷热大闯关",
-        "url": "https://www.iq.com/play/1mb3m08m8o1?lang=id_id&utm_source=iq_ranking",
-        "poster_url": "https://pic7.iqiyipic.com/image/20261204/01/ed/a_101736362_m_601_m1_390_540.jpg",
-        "year": null,
-        "quality": null,
-        "category": "Anime · iQIYI",
-        "country": "Japan / China",
-        "provider": "iQIYI",
-        "providers": [
-          "iQIYI"
-        ]
-      }
-    },
-    "https://www.iq.com/play/29p9ij2w4td?lang=id_id&utm_source=iq_ranking": {
-      "match": true,
-      "item": {
-        "source": "Anime",
-        "source_type": "series",
-        "title": "便利店美食欢乐品尝记",
-        "url": "https://www.iq.com/play/29p9ij2w4td?lang=id_id&utm_source=iq_ranking",
-        "poster_url": "https://pic3.iqiyipic.com/image/20261124/84/8e/a_101655681_m_601_m1_390_540.jpg",
         "year": null,
         "quality": null,
         "category": "Anime · iQIYI",
