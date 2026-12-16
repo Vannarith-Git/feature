@@ -2,8 +2,17 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-15T08:33:14.646000+00:00",
+  "generated_at": "2026-12-16T15:16:05.024926+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Hershey",
+      "url": "https://hollymoviehd.cc/hershey-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -262,15 +271,6 @@
       "title": "In a Holidaze",
       "url": "https://hollymoviehd.cc/in-a-holidaze-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "The Man with the Bag",
-      "url": "https://hollymoviehd.cc/the-man-with-the-bag-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
       "year": "2026",
       "quality": "HD"
     }

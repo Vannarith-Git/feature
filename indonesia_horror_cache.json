@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-16T03:56:38.708909+00:00",
+  "generated_at": "2026-12-16T15:16:38.537033+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -73,16 +73,6 @@
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/dragons-rescue-riders-secrets-of-the-songwing": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-25T16:00:29.790145+00:00"
-    },
-    "https://www.justwatch.com/id/movie/baron-blood": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-25T16:00:29.790145+00:00"
-    },
     "https://www.justwatch.com/id/movie/dead-but-dreaming": {
       "match": false,
       "item": null,
@@ -1562,6 +1552,16 @@
       "match": false,
       "item": null,
       "checked_at": "2026-12-16T03:56:38.708909+00:00"
+    },
+    "https://www.justwatch.com/id/movie/death-of-a-unicorn": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-16T15:16:38.537033+00:00"
+    },
+    "https://www.justwatch.com/id/movie/the-forest-2016": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-16T15:16:38.537033+00:00"
     }
   }
 }
