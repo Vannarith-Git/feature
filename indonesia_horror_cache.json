@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-14T11:02:01.460593+00:00",
+  "generated_at": "2026-12-16T03:56:38.708909+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -11,6 +11,21 @@
   ],
   "provider_errors": [],
   "items": [
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "Cek Khodam",
+      "url": "https://www.justwatch.com/id/movie/cek-khodam",
+      "poster_url": "https://images.justwatch.com/poster/345948590/s332/cek-khodam.jpg",
+      "year": "2026",
+      "quality": "4K",
+      "category": "Comedy, Horror",
+      "country": "Indonesia",
+      "providers": [
+        "Netflix"
+      ],
+      "provider": "Netflix"
+    },
     {
       "source": "Indonesian Horror",
       "source_type": "movie",
@@ -58,16 +73,6 @@
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/sirwinakuy": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-25T06:28:09.936968+00:00"
-    },
-    "https://www.justwatch.com/id/movie/dragons-rescue-riders-hunt-for-the-golden-dragon": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-25T16:00:29.790145+00:00"
-    },
     "https://www.justwatch.com/id/movie/dragons-rescue-riders-secrets-of-the-songwing": {
       "match": false,
       "item": null,
@@ -1547,6 +1552,16 @@
       "match": false,
       "item": null,
       "checked_at": "2026-12-12T18:58:53.824938+00:00"
+    },
+    "https://www.justwatch.com/id/movie/barbarian": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-16T03:56:38.708909+00:00"
+    },
+    "https://www.justwatch.com/id/movie/abigail-2024": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-16T03:56:38.708909+00:00"
     }
   }
 }
