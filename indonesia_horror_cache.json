@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-17T02:53:10.456176+00:00",
+  "generated_at": "2026-12-17T09:20:14.308891+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -44,6 +44,21 @@
     {
       "source": "Indonesian Horror",
       "source_type": "movie",
+      "title": "Laddaland Housing Estate",
+      "url": "https://www.justwatch.com/id/movie/perumahan-laddaland",
+      "poster_url": "https://images.justwatch.com/poster/347463935/s332/perumahan-laddaland.jpg",
+      "year": "2026",
+      "quality": "4K",
+      "category": "Drama, Horror, Mystery & Thriller",
+      "country": "Indonesia",
+      "providers": [
+        "Netflix"
+      ],
+      "provider": "Netflix"
+    },
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
       "title": "The Female Followers of the Devil",
       "url": "https://www.justwatch.com/id/movie/para-betina-pengikut-iblis",
       "poster_url": "https://images.justwatch.com/poster/320576313/s332/para-betina-pengikut-iblis.jpg",
@@ -58,16 +73,6 @@
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/maleficarum": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-25T16:00:29.790145+00:00"
-    },
-    "https://www.justwatch.com/id/movie/the-lord-of-the-rings-the-fellowship-of-the-ring": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-25T16:00:29.790145+00:00"
-    },
     "https://www.justwatch.com/id/movie/the-lord-of-the-rings-the-return-of-the-king": {
       "match": false,
       "item": null,
@@ -1547,6 +1552,26 @@
       "match": false,
       "item": null,
       "checked_at": "2026-12-17T02:53:10.456176+00:00"
+    },
+    "https://www.justwatch.com/id/movie/perumahan-laddaland": {
+      "match": true,
+      "item": {
+        "source": "Indonesian Horror",
+        "source_type": "movie",
+        "title": "Laddaland Housing Estate",
+        "url": "https://www.justwatch.com/id/movie/perumahan-laddaland",
+        "poster_url": "https://images.justwatch.com/poster/347463935/s332/perumahan-laddaland.jpg",
+        "year": "2026",
+        "quality": "4K",
+        "category": "Drama, Horror, Mystery & Thriller",
+        "country": "Indonesia"
+      },
+      "checked_at": "2026-12-17T09:20:14.308891+00:00"
+    },
+    "https://www.justwatch.com/id/movie/dont-worry-darling": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-17T09:20:14.308891+00:00"
     }
   }
 }
