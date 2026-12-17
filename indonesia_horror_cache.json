@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-16T15:16:38.537033+00:00",
+  "generated_at": "2026-12-17T02:53:10.456176+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -11,21 +11,6 @@
   ],
   "provider_errors": [],
   "items": [
-    {
-      "source": "Indonesian Horror",
-      "source_type": "movie",
-      "title": "Cek Khodam",
-      "url": "https://www.justwatch.com/id/movie/cek-khodam",
-      "poster_url": "https://images.justwatch.com/poster/345948590/s332/cek-khodam.jpg",
-      "year": "2026",
-      "quality": "4K",
-      "category": "Comedy, Horror",
-      "country": "Indonesia",
-      "providers": [
-        "Netflix"
-      ],
-      "provider": "Netflix"
-    },
     {
       "source": "Indonesian Horror",
       "source_type": "movie",
@@ -73,11 +58,6 @@
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/dead-but-dreaming": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-25T16:00:29.790145+00:00"
-    },
     "https://www.justwatch.com/id/movie/maleficarum": {
       "match": false,
       "item": null,
@@ -1562,6 +1542,11 @@
       "match": false,
       "item": null,
       "checked_at": "2026-12-16T15:16:38.537033+00:00"
+    },
+    "https://www.justwatch.com/id/movie/confessions-of-a-shaman": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-17T02:53:10.456176+00:00"
     }
   }
 }
