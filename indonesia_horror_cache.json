@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-17T09:20:14.308891+00:00",
+  "generated_at": "2026-12-18T03:05:41.044249+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -73,11 +73,6 @@
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/the-lord-of-the-rings-the-return-of-the-king": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-25T16:00:29.790145+00:00"
-    },
     "https://www.justwatch.com/id/movie/marty-supreme": {
       "match": false,
       "item": null,
@@ -1572,6 +1567,11 @@
       "match": false,
       "item": null,
       "checked_at": "2026-12-17T09:20:14.308891+00:00"
+    },
+    "https://www.justwatch.com/id/movie/quarantine-2-terminal": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-18T03:05:41.044249+00:00"
     }
   }
 }
