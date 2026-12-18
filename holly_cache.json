@@ -2,8 +2,26 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-18T17:53:19.853874+00:00",
+  "generated_at": "2026-12-18T23:55:51.087194+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Ramayana: Rise of a Legend",
+      "url": "https://hollymoviehd.cc/ramayana-rise-of-a-legend-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "A Prince in Paradise: A Royal Wedding",
+      "url": "https://hollymoviehd.cc/a-prince-in-paradise-a-royal-wedding-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/iwTtASYQYNleTkd44nGS80Uu8gC.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -253,24 +271,6 @@
       "title": "Quantum Supremacy",
       "url": "https://hollymoviehd.cc/quantum-supremacy-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/oU9td2mvEu04rLGlynziVmNo16b.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "The Snowflake Effect",
-      "url": "https://hollymoviehd.cc/the-snowflake-effect-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/dzE3TMIHNux9NMpyRcU6BxjAkaZ.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Sense and Sensibility",
-      "url": "https://hollymoviehd.cc/sense-and-sensibility-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
       "year": "2026",
       "quality": "HD"
     }
