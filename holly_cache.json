@@ -2,8 +2,17 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-18T09:29:28.107315+00:00",
+  "generated_at": "2026-12-18T17:53:19.853874+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Ray Gunn",
+      "url": "https://hollymoviehd.cc/ray-gunn-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -262,15 +271,6 @@
       "title": "Sense and Sensibility",
       "url": "https://hollymoviehd.cc/sense-and-sensibility-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-      "url": "https://hollymoviehd.cc/diary-of-a-wimpy-kid-christmas-the-getaway-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
       "year": "2026",
       "quality": "HD"
     }
