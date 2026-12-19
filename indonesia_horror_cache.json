@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-19T15:37:43.316933+00:00",
+  "generated_at": "2026-12-19T16:40:14.645623+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -9,7 +9,9 @@
     "KlikFilm",
     "Viu"
   ],
-  "provider_errors": [],
+  "provider_errors": [
+    "Prime Video: HTTPError"
+  ],
   "items": [
     {
       "source": "Indonesian Horror",
