@@ -2,8 +2,17 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-19T15:37:10.793231+00:00",
+  "generated_at": "2026-12-19T20:10:43.867371+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "The Cat in the Hat",
+      "url": "https://hollymoviehd.cc/the-cat-in-the-hat-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -262,15 +271,6 @@
       "title": "A Grand Biltmore Christmas",
       "url": "https://hollymoviehd.cc/a-grand-biltmore-christmas-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Omega",
-      "url": "https://hollymoviehd.cc/omega-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/2pTjRxMJjIzHgtFWRhE2RK7JFyB.jpg",
       "year": "2026",
       "quality": "HD"
     }
