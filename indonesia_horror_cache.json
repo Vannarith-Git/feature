@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-19T02:55:53.762251+00:00",
+  "generated_at": "2026-12-19T03:24:59.193093+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -9,14 +9,69 @@
     "KlikFilm",
     "Viu"
   ],
-  "provider_errors": [
-    "Netflix: HTTPError",
-    "Prime Video: HTTPError",
-    "Catchplay: HTTPError",
-    "KlikFilm: HTTPError",
-    "Viu: HTTPError"
+  "provider_errors": [],
+  "items": [
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "Dosa: Penebusan atau Pengampunan",
+      "url": "https://www.justwatch.com/id/movie/dosa-penebusan-atau-pengampunan",
+      "poster_url": "https://images.justwatch.com/poster/345524325/s332/dosa-penebusan-atau-pengampunan.jpg",
+      "year": "2026",
+      "quality": "HD",
+      "category": "Horror",
+      "country": "Indonesia",
+      "providers": [
+        "Catchplay"
+      ],
+      "provider": "Catchplay"
+    },
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "Fireworks",
+      "url": "https://www.justwatch.com/id/movie/fireworks",
+      "poster_url": "https://images.justwatch.com/poster/323419746/s332/fireworks.jpg",
+      "year": "2023",
+      "quality": "HD",
+      "category": "Drama, Mystery & Thriller, Science-Fiction",
+      "country": "Indonesia",
+      "providers": [
+        "KlikFilm"
+      ],
+      "provider": "KlikFilm"
+    },
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "Laddaland Housing Estate",
+      "url": "https://www.justwatch.com/id/movie/perumahan-laddaland",
+      "poster_url": "https://images.justwatch.com/poster/347463935/s332/perumahan-laddaland.jpg",
+      "year": "2026",
+      "quality": "4K",
+      "category": "Drama, Horror, Mystery & Thriller",
+      "country": "Indonesia",
+      "providers": [
+        "Netflix"
+      ],
+      "provider": "Netflix"
+    },
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "The Female Followers of the Devil",
+      "url": "https://www.justwatch.com/id/movie/para-betina-pengikut-iblis",
+      "poster_url": "https://images.justwatch.com/poster/320576313/s332/para-betina-pengikut-iblis.jpg",
+      "year": "2023",
+      "quality": "HD",
+      "category": "Horror, Mystery & Thriller",
+      "country": "Indonesia",
+      "providers": [
+        "KlikFilm"
+      ],
+      "provider": "KlikFilm"
+    }
   ],
-  "items": [],
   "candidate_results": {
     "https://www.justwatch.com/id/movie/marty-supreme": {
       "match": false,
