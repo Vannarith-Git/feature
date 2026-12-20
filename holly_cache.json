@@ -2,8 +2,44 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-20T03:13:36.832377+00:00",
+  "generated_at": "2026-12-20T05:11:16.978135+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Homecam",
+      "url": "https://hollymoviehd.cc/homecam-2025/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/vmzdYJlGrE24xAv9XxwoezsdEy4.jpg",
+      "year": "2025",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Clayface",
+      "url": "https://hollymoviehd.cc/clayface-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Killing Time",
+      "url": "https://hollymoviehd.cc/killing-time-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/7znHCHz9o1j2WDBzzWFrplAgflS.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Digger",
+      "url": "https://hollymoviehd.cc/digger-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -235,42 +271,6 @@
       "title": "Drummer Boy",
       "url": "https://hollymoviehd.cc/drummer-boy-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Klara and the Sun",
-      "url": "https://hollymoviehd.cc/klara-and-the-sun-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Wildwood",
-      "url": "https://hollymoviehd.cc/wildwood-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "An Angel in My Stocking",
-      "url": "https://hollymoviehd.cc/an-angel-in-my-stocking-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/sk2kU5bXAfW3sgt8Brs8lNsfk5m.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Mistletoe and Mimosas",
-      "url": "https://hollymoviehd.cc/mistletoe-and-mimosas-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/nxU3FefyvZZ1dMDpJu1cgobJyeS.jpg",
       "year": "2026",
       "quality": "HD"
     }
