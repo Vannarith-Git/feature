@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-20T15:32:18.681602+00:00",
+  "generated_at": "2026-12-20T15:42:01.938752+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -9,60 +9,25 @@
     "KlikFilm",
     "Viu"
   ],
-  "provider_errors": [
-    "Netflix: HTTPError",
-    "Prime Video: HTTPError",
-    "Catchplay: HTTPError",
-    "KlikFilm: HTTPError",
-    "Viu: HTTPError"
+  "provider_errors": [],
+  "items": [
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "Laddaland Housing Estate",
+      "url": "https://www.justwatch.com/id/movie/perumahan-laddaland",
+      "poster_url": "https://images.justwatch.com/poster/347463935/s332/perumahan-laddaland.jpg",
+      "year": "2026",
+      "quality": "4K",
+      "category": "Drama, Horror, Mystery & Thriller",
+      "country": "Indonesia",
+      "providers": [
+        "Netflix"
+      ],
+      "provider": "Netflix"
+    }
   ],
-  "items": [],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/the-lord-of-the-rings-the-two-towers": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-25T16:00:29.790145+00:00"
-    },
-    "https://www.justwatch.com/id/movie/saw-vi": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-26T01:43:30.320841+00:00"
-    },
-    "https://www.justwatch.com/id/movie/izla": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-26T14:12:37.364187+00:00"
-    },
-    "https://www.justwatch.com/id/movie/blade-trinity": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-27T02:29:38.673858+00:00"
-    },
-    "https://www.justwatch.com/id/movie/seahorse-2026": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-27T08:21:37.059445+00:00"
-    },
-    "https://www.justwatch.com/id/movie/all-the-time": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-27T08:21:37.059445+00:00"
-    },
-    "https://www.justwatch.com/id/movie/muse": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-27T08:21:37.059445+00:00"
-    },
-    "https://www.justwatch.com/id/movie/term-life": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-27T08:21:37.059445+00:00"
-    },
-    "https://www.justwatch.com/id/movie/le-patient": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-27T08:21:37.059445+00:00"
-    },
     "https://www.justwatch.com/id/movie/a-name-for-evil": {
       "match": false,
       "item": null,
@@ -1517,6 +1482,51 @@
       "match": false,
       "item": null,
       "checked_at": "2026-12-19T19:21:37.321410+00:00"
+    },
+    "https://www.justwatch.com/id/movie/lupin-fireplace": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-20T15:42:01.938752+00:00"
+    },
+    "https://www.justwatch.com/id/movie/step-into-the-movies-with-derek-and-julianne-hough": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-20T15:42:01.938752+00:00"
+    },
+    "https://www.justwatch.com/id/movie/biswa-kalyan-rath-biswa-mast-aadmi": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-20T15:42:01.938752+00:00"
+    },
+    "https://www.justwatch.com/id/movie/charlie-and-the-chocolate-factory": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-20T15:42:01.938752+00:00"
+    },
+    "https://www.justwatch.com/id/movie/suzume-no-tojimari": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-20T15:42:01.938752+00:00"
+    },
+    "https://www.justwatch.com/id/movie/ebon-lundin": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-20T15:42:01.938752+00:00"
+    },
+    "https://www.justwatch.com/id/movie/nefta-football-club": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-20T15:42:01.938752+00:00"
+    },
+    "https://www.justwatch.com/id/movie/le-pardon": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-20T15:42:01.938752+00:00"
+    },
+    "https://www.justwatch.com/id/movie/the-one": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-20T15:42:01.938752+00:00"
     }
   }
 }
