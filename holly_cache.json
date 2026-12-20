@@ -2,8 +2,26 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-19T20:10:43.867371+00:00",
+  "generated_at": "2026-12-20T02:55:52.359614+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "The Dead Thing",
+      "url": "https://hollymoviehd.cc/the-dead-thing-2025/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/mhg1zYmo0CwQITXEIs45lxR5EOE.jpg",
+      "year": "2025",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Motor City",
+      "url": "https://hollymoviehd.cc/motor-city-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/cWAVzTWm9xdc8skHH7h1vreUtcD.jpg",
+      "year": "2026",
+      "quality": "BluRay"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -253,24 +271,6 @@
       "title": "Morena",
       "url": "https://hollymoviehd.cc/morena-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/4qhYZwUqus2AFJ3Ht87TpYXAhao.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Tigang",
-      "url": "https://hollymoviehd.cc/tigang-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/AbFwRoUOvBYdMHV8nYGbvFY8CU0.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "A Grand Biltmore Christmas",
-      "url": "https://hollymoviehd.cc/a-grand-biltmore-christmas-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
       "year": "2026",
       "quality": "HD"
     }
