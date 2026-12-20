@@ -2,8 +2,26 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-20T05:11:16.978135+00:00",
+  "generated_at": "2026-12-20T05:40:07.092839+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "url": "https://hollymoviehd.cc/batman-knightfall-part-2-knightquest-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+      "year": "2026",
+      "quality": "BluRay"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "The World of Love",
+      "url": "https://hollymoviehd.cc/the-world-of-love-2025/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/hj4tYEEPv9poXRz6sY5xoiS8Fwu.jpg",
+      "year": "2025",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -255,24 +273,6 @@
       "poster_url": "https://image.tmdb.org/t/p/w342/8LbBoZyE9bgB7KlMnGJnobFnlYr.jpg",
       "year": "2026",
       "quality": "BluRay"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "How to Rob a Bank",
-      "url": "https://hollymoviehd.cc/how-to-rob-a-bank-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Drummer Boy",
-      "url": "https://hollymoviehd.cc/drummer-boy-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
-      "year": "2026",
-      "quality": "HD"
     }
   ]
 }
