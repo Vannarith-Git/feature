@@ -2,8 +2,17 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-20T05:40:07.092839+00:00",
+  "generated_at": "2026-12-20T07:44:40.484522+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Once Upon a Time in Harlem",
+      "url": "https://hollymoviehd.cc/once-upon-a-time-in-harlem-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/s0RPxj5uZ13TjTPfJaSebgxtbmF.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -264,15 +273,6 @@
       "poster_url": "https://image.tmdb.org/t/p/w342/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
       "year": "2026",
       "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Semolina Pilchard",
-      "url": "https://hollymoviehd.cc/semolina-pilchard-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/8LbBoZyE9bgB7KlMnGJnobFnlYr.jpg",
-      "year": "2026",
-      "quality": "BluRay"
     }
   ]
 }
