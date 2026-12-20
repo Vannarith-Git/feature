@@ -2,8 +2,26 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-20T02:55:52.359614+00:00",
+  "generated_at": "2026-12-20T03:13:36.832377+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Samakdo",
+      "url": "https://hollymoviehd.cc/samakdo-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/uH7eNLhNS3pIwfMMXcxYu3F62pP.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Good Autumn, Mommy",
+      "url": "https://hollymoviehd.cc/good-autumn-mommy-2025/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/iDjEKDN4M7SgeM3Qk1o2lVsvZAu.jpg",
+      "year": "2025",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -253,24 +271,6 @@
       "title": "Mistletoe and Mimosas",
       "url": "https://hollymoviehd.cc/mistletoe-and-mimosas-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/nxU3FefyvZZ1dMDpJu1cgobJyeS.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Trust Me, I’m a Doctor",
-      "url": "https://hollymoviehd.cc/trust-me-im-a-doctor-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/gUJezWJqMeeTH6rH91j9lzUfwPH.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Morena",
-      "url": "https://hollymoviehd.cc/morena-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/4qhYZwUqus2AFJ3Ht87TpYXAhao.jpg",
       "year": "2026",
       "quality": "HD"
     }
