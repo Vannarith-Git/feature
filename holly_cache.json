@@ -2,8 +2,17 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-20T07:44:40.484522+00:00",
+  "generated_at": "2026-12-20T14:28:22.936738+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Barking All the Way",
+      "url": "https://hollymoviehd.cc/barking-all-the-way-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/kPXPyz0SR419i4z7ow22PcPrxPp.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -264,15 +273,6 @@
       "poster_url": "https://image.tmdb.org/t/p/w342/7psYxnfWGwNCJvGLFOYQ197lXW5.jpg",
       "year": "2025",
       "quality": "BluRay"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "NAZA",
-      "url": "https://hollymoviehd.cc/naza-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
-      "year": "2026",
-      "quality": "HD"
     }
   ]
 }
