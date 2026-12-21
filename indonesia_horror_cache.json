@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-21T09:48:23.537341+00:00",
+  "generated_at": "2026-12-21T13:56:08.996554+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -43,11 +43,6 @@
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/a-name-for-evil": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-27T08:21:37.059445+00:00"
-    },
     "https://www.justwatch.com/id/movie/whistle-down-wind": {
       "match": false,
       "item": null,
@@ -1542,6 +1537,11 @@
       "match": false,
       "item": null,
       "checked_at": "2026-12-20T15:42:01.938752+00:00"
+    },
+    "https://www.justwatch.com/id/movie/the-front-room": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-21T13:56:08.996554+00:00"
     }
   }
 }
