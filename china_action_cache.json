@@ -1,7 +1,7 @@
 {
   "source": "Chinese Martial Arts",
   "source_url": "https://www.iq.com/wiki/id_id/ranking?area=5485711420338533%3B%3B%3B%3B&channel=1&sort=4&type=7288980245968133",
-  "generated_at": "2026-12-21T08:32:06.396761+00:00",
+  "generated_at": "2026-12-22T06:20:22.411703+00:00",
   "providers": [
     "iQIYI"
   ],
@@ -160,21 +160,6 @@
     {
       "source": "Chinese Martial Arts",
       "source_type": "movie",
-      "title": "Ip Man - Master Awakening",
-      "url": "https://www.iq.com/play/1615q9e6g1s?lang=id_id&utm_source=iq_ranking",
-      "poster_url": "https://pic3.iqiyipic.com/image/20260710/74/c8/v_204581270_m_601_zh-CN_390_540.jpg",
-      "year": null,
-      "quality": null,
-      "category": "Chinese Martial Arts / Wuxia / Kung Fu · iQIYI",
-      "country": "China",
-      "provider": "iQIYI",
-      "providers": [
-        "iQIYI"
-      ]
-    },
-    {
-      "source": "Chinese Martial Arts",
-      "source_type": "movie",
       "title": "Chen Zhen：Storm Over the Concession",
       "url": "https://www.iq.com/play/pr8zovwaus?lang=id_id&utm_source=iq_ranking",
       "poster_url": "https://pic5.iqiyipic.com/image/20260203/6a/9c/v_193075878_m_601_m2_390_540.jpg",
@@ -298,6 +283,21 @@
       "title": "YinYang Painted Skin",
       "url": "https://www.iq.com/play/p8wfh5epnw?lang=id_id&utm_source=iq_ranking",
       "poster_url": "https://pic6.iqiyipic.com/image/20260703/2a/66/v_201747603_m_601_zh-CN_m1_390_540.jpg",
+      "year": null,
+      "quality": null,
+      "category": "Chinese Martial Arts / Wuxia / Kung Fu · iQIYI",
+      "country": "China",
+      "provider": "iQIYI",
+      "providers": [
+        "iQIYI"
+      ]
+    },
+    {
+      "source": "Chinese Martial Arts",
+      "source_type": "movie",
+      "title": "Kembali ke mana-mana",
+      "url": "https://www.iq.com/play/zbcdtx0560?lang=id_id&utm_source=iq_ranking",
+      "poster_url": "https://pic7.iqiyipic.com/image/20260704/22/ca/v_202954247_m_601_zh-CN_390_540.jpg",
       "year": null,
       "quality": null,
       "category": "Chinese Martial Arts / Wuxia / Kung Fu · iQIYI",
@@ -489,24 +489,6 @@
         ]
       }
     },
-    "https://www.iq.com/play/1615q9e6g1s?lang=id_id&utm_source=iq_ranking": {
-      "match": true,
-      "item": {
-        "source": "Chinese Martial Arts",
-        "source_type": "movie",
-        "title": "Ip Man - Master Awakening",
-        "url": "https://www.iq.com/play/1615q9e6g1s?lang=id_id&utm_source=iq_ranking",
-        "poster_url": "https://pic3.iqiyipic.com/image/20260710/74/c8/v_204581270_m_601_zh-CN_390_540.jpg",
-        "year": null,
-        "quality": null,
-        "category": "Chinese Martial Arts / Wuxia / Kung Fu · iQIYI",
-        "country": "China",
-        "provider": "iQIYI",
-        "providers": [
-          "iQIYI"
-        ]
-      }
-    },
     "https://www.iq.com/play/pr8zovwaus?lang=id_id&utm_source=iq_ranking": {
       "match": true,
       "item": {
@@ -659,6 +641,24 @@
         "title": "YinYang Painted Skin",
         "url": "https://www.iq.com/play/p8wfh5epnw?lang=id_id&utm_source=iq_ranking",
         "poster_url": "https://pic6.iqiyipic.com/image/20260703/2a/66/v_201747603_m_601_zh-CN_m1_390_540.jpg",
+        "year": null,
+        "quality": null,
+        "category": "Chinese Martial Arts / Wuxia / Kung Fu · iQIYI",
+        "country": "China",
+        "provider": "iQIYI",
+        "providers": [
+          "iQIYI"
+        ]
+      }
+    },
+    "https://www.iq.com/play/zbcdtx0560?lang=id_id&utm_source=iq_ranking": {
+      "match": true,
+      "item": {
+        "source": "Chinese Martial Arts",
+        "source_type": "movie",
+        "title": "Kembali ke mana-mana",
+        "url": "https://www.iq.com/play/zbcdtx0560?lang=id_id&utm_source=iq_ranking",
+        "poster_url": "https://pic7.iqiyipic.com/image/20260704/22/ca/v_202954247_m_601_zh-CN_390_540.jpg",
         "year": null,
         "quality": null,
         "category": "Chinese Martial Arts / Wuxia / Kung Fu · iQIYI",
