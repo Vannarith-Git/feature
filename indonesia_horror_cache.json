@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-21T13:56:08.996554+00:00",
+  "generated_at": "2026-12-22T05:16:54.629843+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -43,51 +43,6 @@
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/whistle-down-wind": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-27T08:21:37.059445+00:00"
-    },
-    "https://www.justwatch.com/id/movie/hard-times": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-27T19:43:18.448315+00:00"
-    },
-    "https://www.justwatch.com/id/movie/salmas-big-wish": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-27T19:43:18.448315+00:00"
-    },
-    "https://www.justwatch.com/id/movie/the-blair-witch-project": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-27T23:16:11.611256+00:00"
-    },
-    "https://www.justwatch.com/id/movie/insidious-5": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-27T23:16:11.611256+00:00"
-    },
-    "https://www.justwatch.com/id/movie/disturbia": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-27T23:16:11.611256+00:00"
-    },
-    "https://www.justwatch.com/id/movie/the-conjuring": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-28T08:55:38.236480+00:00"
-    },
-    "https://www.justwatch.com/id/movie/the-conjuring-2": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-28T08:55:38.236480+00:00"
-    },
-    "https://www.justwatch.com/id/movie/the-nun-2018": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-28T08:55:38.236480+00:00"
-    },
     "https://www.justwatch.com/id/movie/annabelle-creation": {
       "match": false,
       "item": null,
@@ -1542,6 +1497,51 @@
       "match": false,
       "item": null,
       "checked_at": "2026-12-21T13:56:08.996554+00:00"
+    },
+    "https://www.justwatch.com/id/movie/anirban-dasgupta-take-it-easy": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-22T05:16:54.629843+00:00"
+    },
+    "https://www.justwatch.com/id/movie/the-social-reckoning": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-22T05:16:54.629843+00:00"
+    },
+    "https://www.justwatch.com/id/movie/untold-one-giant-upset": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-22T05:16:54.629843+00:00"
+    },
+    "https://www.justwatch.com/id/movie/what-did-jack-do": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-22T05:16:54.629843+00:00"
+    },
+    "https://www.justwatch.com/id/movie/novocaine-2025": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-22T05:16:54.629843+00:00"
+    },
+    "https://www.justwatch.com/id/movie/all-you-need-is-kill": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-22T05:16:54.629843+00:00"
+    },
+    "https://www.justwatch.com/id/movie/snow-white-and-the-huntsman": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-22T05:16:54.629843+00:00"
+    },
+    "https://www.justwatch.com/id/movie/the-huntsman-winters-war": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-22T05:16:54.629843+00:00"
+    },
+    "https://www.justwatch.com/id/movie/the-afters": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-22T05:16:54.629843+00:00"
     }
   }
 }
