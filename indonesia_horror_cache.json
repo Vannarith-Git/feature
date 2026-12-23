@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-22T05:16:54.629843+00:00",
+  "generated_at": "2026-12-23T18:27:39.659991+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -29,12 +29,42 @@
     {
       "source": "Indonesian Horror",
       "source_type": "movie",
-      "title": "Laddaland Housing Estate",
-      "url": "https://www.justwatch.com/id/movie/perumahan-laddaland",
-      "poster_url": "https://images.justwatch.com/poster/347463935/s332/perumahan-laddaland.jpg",
+      "title": "Harusnya Horror",
+      "url": "https://www.justwatch.com/id/movie/harusnya-horror-2026",
+      "poster_url": "https://images.justwatch.com/poster/347832936/s332/harusnya-horror-2026.jpg",
       "year": "2026",
-      "quality": "4K",
-      "category": "Drama, Horror, Mystery & Thriller",
+      "quality": null,
+      "category": "Comedy, Fantasy, Horror",
+      "country": "Indonesia",
+      "providers": [
+        "Netflix"
+      ],
+      "provider": "Netflix"
+    },
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "Lost",
+      "url": "https://www.justwatch.com/id/movie/lost",
+      "poster_url": "https://images.justwatch.com/poster/205079207/s332/lost.jpg",
+      "year": "2018",
+      "quality": "HD",
+      "category": "Horror, Mystery & Thriller",
+      "country": "Indonesia",
+      "providers": [
+        "Netflix"
+      ],
+      "provider": "Netflix"
+    },
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "Reunion Z",
+      "url": "https://www.justwatch.com/id/movie/reuni-z",
+      "poster_url": "https://images.justwatch.com/poster/326073136/s332/reuni-z.jpg",
+      "year": "2018",
+      "quality": "HD",
+      "category": "Comedy, Horror",
       "country": "Indonesia",
       "providers": [
         "Netflix"
@@ -43,26 +73,6 @@
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/annabelle-creation": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-28T08:55:38.236480+00:00"
-    },
-    "https://www.justwatch.com/id/movie/annabelle-comes-home": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-28T08:55:38.236480+00:00"
-    },
-    "https://www.justwatch.com/id/movie/incomplete-chairs": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-28T15:53:39.727027+00:00"
-    },
-    "https://www.justwatch.com/id/movie/i-dont-like-it-here": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-28T15:53:39.727027+00:00"
-    },
     "https://www.justwatch.com/id/movie/dead-media": {
       "match": false,
       "item": null,
@@ -1542,6 +1552,56 @@
       "match": false,
       "item": null,
       "checked_at": "2026-12-22T05:16:54.629843+00:00"
+    },
+    "https://www.justwatch.com/id/movie/the-addams-family-2": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-23T18:27:39.659991+00:00"
+    },
+    "https://www.justwatch.com/id/movie/reuni-z": {
+      "match": true,
+      "item": {
+        "source": "Indonesian Horror",
+        "source_type": "movie",
+        "title": "Reunion Z",
+        "url": "https://www.justwatch.com/id/movie/reuni-z",
+        "poster_url": "https://images.justwatch.com/poster/326073136/s332/reuni-z.jpg",
+        "year": "2018",
+        "quality": "HD",
+        "category": "Comedy, Horror",
+        "country": "Indonesia"
+      },
+      "checked_at": "2026-12-23T18:27:39.659991+00:00"
+    },
+    "https://www.justwatch.com/id/movie/lost": {
+      "match": true,
+      "item": {
+        "source": "Indonesian Horror",
+        "source_type": "movie",
+        "title": "Lost",
+        "url": "https://www.justwatch.com/id/movie/lost",
+        "poster_url": "https://images.justwatch.com/poster/205079207/s332/lost.jpg",
+        "year": "2018",
+        "quality": "HD",
+        "category": "Horror, Mystery & Thriller",
+        "country": "Indonesia"
+      },
+      "checked_at": "2026-12-23T18:27:39.659991+00:00"
+    },
+    "https://www.justwatch.com/id/movie/harusnya-horror-2026": {
+      "match": true,
+      "item": {
+        "source": "Indonesian Horror",
+        "source_type": "movie",
+        "title": "Harusnya Horror",
+        "url": "https://www.justwatch.com/id/movie/harusnya-horror-2026",
+        "poster_url": "https://images.justwatch.com/poster/347832936/s332/harusnya-horror-2026.jpg",
+        "year": "2026",
+        "quality": null,
+        "category": "Comedy, Fantasy, Horror",
+        "country": "Indonesia"
+      },
+      "checked_at": "2026-12-23T18:27:39.659991+00:00"
     }
   }
 }
