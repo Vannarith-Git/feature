@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-25T03:26:34.249998+00:00",
+  "generated_at": "2026-12-25T03:47:04.234107+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -73,11 +73,6 @@
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/kordell-stewart-slash-and-burn": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-28T15:53:39.727027+00:00"
-    },
     "https://www.justwatch.com/id/movie/10-cloverfield-lane": {
       "match": false,
       "item": null,
@@ -1602,6 +1597,11 @@
       "match": false,
       "item": null,
       "checked_at": "2026-12-23T19:29:27.450452+00:00"
+    },
+    "https://www.justwatch.com/id/movie/overlord": {
+      "match": false,
+      "item": null,
+      "checked_at": "2026-12-25T03:47:04.234107+00:00"
     }
   }
 }
