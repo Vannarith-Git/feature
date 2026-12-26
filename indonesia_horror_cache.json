@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-26T10:54:42.719249+00:00",
+  "generated_at": "2026-12-26T11:07:07.005437+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -9,14 +9,69 @@
     "KlikFilm",
     "Viu"
   ],
-  "provider_errors": [
-    "Netflix: HTTPError",
-    "Prime Video: HTTPError",
-    "Catchplay: HTTPError",
-    "KlikFilm: HTTPError",
-    "Viu: HTTPError"
+  "provider_errors": [],
+  "items": [
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "Dosa: Penebusan atau Pengampunan",
+      "url": "https://www.justwatch.com/id/movie/dosa-penebusan-atau-pengampunan",
+      "poster_url": "https://images.justwatch.com/poster/345524325/s332/dosa-penebusan-atau-pengampunan.jpg",
+      "year": "2026",
+      "quality": "HD",
+      "category": "Horror",
+      "country": "Indonesia",
+      "providers": [
+        "Catchplay"
+      ],
+      "provider": "Catchplay"
+    },
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "Harusnya Horror",
+      "url": "https://www.justwatch.com/id/movie/harusnya-horror-2026",
+      "poster_url": "https://images.justwatch.com/poster/347832936/s332/harusnya-horror-2026.jpg",
+      "year": "2026",
+      "quality": null,
+      "category": "Comedy, Fantasy, Horror",
+      "country": "Indonesia",
+      "providers": [
+        "Netflix"
+      ],
+      "provider": "Netflix"
+    },
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "Lost",
+      "url": "https://www.justwatch.com/id/movie/lost",
+      "poster_url": "https://images.justwatch.com/poster/205079207/s332/lost.jpg",
+      "year": "2018",
+      "quality": "HD",
+      "category": "Horror, Mystery & Thriller",
+      "country": "Indonesia",
+      "providers": [
+        "Netflix"
+      ],
+      "provider": "Netflix"
+    },
+    {
+      "source": "Indonesian Horror",
+      "source_type": "movie",
+      "title": "Reunion Z",
+      "url": "https://www.justwatch.com/id/movie/reuni-z",
+      "poster_url": "https://images.justwatch.com/poster/326073136/s332/reuni-z.jpg",
+      "year": "2018",
+      "quality": "HD",
+      "category": "Comedy, Horror",
+      "country": "Indonesia",
+      "providers": [
+        "Netflix"
+      ],
+      "provider": "Netflix"
+    }
   ],
-  "items": [],
   "candidate_results": {
     "https://www.justwatch.com/id/movie/10-cloverfield-lane": {
       "match": false,
