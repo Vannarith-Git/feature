@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2026-12-27T15:00:59.901318+00:00",
+  "generated_at": "2026-12-27T16:32:38.898603+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -11,21 +11,6 @@
   ],
   "provider_errors": [],
   "items": [
-    {
-      "source": "Indonesian Horror",
-      "source_type": "movie",
-      "title": "Dosa: Penebusan atau Pengampunan",
-      "url": "https://www.justwatch.com/id/movie/dosa-penebusan-atau-pengampunan",
-      "poster_url": "https://images.justwatch.com/poster/345524325/s332/dosa-penebusan-atau-pengampunan.jpg",
-      "year": "2026",
-      "quality": "HD",
-      "category": "Horror",
-      "country": "Indonesia",
-      "providers": [
-        "Catchplay"
-      ],
-      "provider": "Catchplay"
-    },
     {
       "source": "Indonesian Horror",
       "source_type": "movie",
