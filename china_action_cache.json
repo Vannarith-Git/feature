@@ -1,12 +1,27 @@
 {
   "source": "Chinese Martial Arts",
   "source_url": "https://www.iq.com/wiki/id_id/ranking?area=5485711420338533%3B%3B%3B%3B&channel=1&sort=4&type=7288980245968133",
-  "generated_at": "2026-12-23T08:15:23.826443+00:00",
+  "generated_at": "2026-12-28T09:18:22.350437+00:00",
   "providers": [
     "iQIYI"
   ],
   "feed_errors": [],
   "items": [
+    {
+      "source": "Chinese Martial Arts",
+      "source_type": "movie",
+      "title": "Blood-hanging coffin",
+      "url": "https://www.iq.com/play/c1h68loy5k?lang=id_id&utm_source=iq_ranking",
+      "poster_url": "https://pic4.iqiyipic.com/image/20240719/69/02/v_176443378_m_601_m2_390_540.jpg",
+      "year": null,
+      "quality": null,
+      "category": "Chinese Martial Arts / Wuxia / Kung Fu · iQIYI",
+      "country": "China",
+      "provider": "iQIYI",
+      "providers": [
+        "iQIYI"
+      ]
+    },
     {
       "source": "Chinese Martial Arts",
       "source_type": "movie",
@@ -291,24 +306,27 @@
       "providers": [
         "iQIYI"
       ]
-    },
-    {
-      "source": "Chinese Martial Arts",
-      "source_type": "movie",
-      "title": "Wu Shen Zhao Zilong",
-      "url": "https://www.iq.com/play/dlvs5xeyig?lang=id_id&utm_source=iq_ranking",
-      "poster_url": "https://pic3.iqiyipic.com/image/20231110/2c/16/v_173086616_m_601_m4_390_540.jpg",
-      "year": null,
-      "quality": null,
-      "category": "Chinese Martial Arts / Wuxia / Kung Fu · iQIYI",
-      "country": "China",
-      "provider": "iQIYI",
-      "providers": [
-        "iQIYI"
-      ]
     }
   ],
   "candidate_results": {
+    "https://www.iq.com/play/c1h68loy5k?lang=id_id&utm_source=iq_ranking": {
+      "match": true,
+      "item": {
+        "source": "Chinese Martial Arts",
+        "source_type": "movie",
+        "title": "Blood-hanging coffin",
+        "url": "https://www.iq.com/play/c1h68loy5k?lang=id_id&utm_source=iq_ranking",
+        "poster_url": "https://pic4.iqiyipic.com/image/20240719/69/02/v_176443378_m_601_m2_390_540.jpg",
+        "year": null,
+        "quality": null,
+        "category": "Chinese Martial Arts / Wuxia / Kung Fu · iQIYI",
+        "country": "China",
+        "provider": "iQIYI",
+        "providers": [
+          "iQIYI"
+        ]
+      }
+    },
     "https://www.iq.com/play/16qgxdl1lsg?lang=id_id&utm_source=iq_ranking": {
       "match": true,
       "item": {
@@ -641,24 +659,6 @@
         "title": "National secret agent",
         "url": "https://www.iq.com/play/1rcagxll4j4?lang=id_id&utm_source=iq_ranking",
         "poster_url": "https://pic2.iqiyipic.com/image/20260525/3b/47/v_174357220_m_601_m5_390_540.jpg",
-        "year": null,
-        "quality": null,
-        "category": "Chinese Martial Arts / Wuxia / Kung Fu · iQIYI",
-        "country": "China",
-        "provider": "iQIYI",
-        "providers": [
-          "iQIYI"
-        ]
-      }
-    },
-    "https://www.iq.com/play/dlvs5xeyig?lang=id_id&utm_source=iq_ranking": {
-      "match": true,
-      "item": {
-        "source": "Chinese Martial Arts",
-        "source_type": "movie",
-        "title": "Wu Shen Zhao Zilong",
-        "url": "https://www.iq.com/play/dlvs5xeyig?lang=id_id&utm_source=iq_ranking",
-        "poster_url": "https://pic3.iqiyipic.com/image/20231110/2c/16/v_173086616_m_601_m4_390_540.jpg",
         "year": null,
         "quality": null,
         "category": "Chinese Martial Arts / Wuxia / Kung Fu · iQIYI",
