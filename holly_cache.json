@@ -2,8 +2,35 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-20T14:28:22.936738+00:00",
+  "generated_at": "2026-12-28T00:52:08.331756+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Kainan 2",
+      "url": "https://hollymoviehd.cc/kainan-2-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/evFZy51ChzTwJaPmgZNKE4zrf89.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Mission: Cross 2",
+      "url": "https://hollymoviehd.cc/mission-cross-2-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Without Remorse",
+      "url": "https://hollymoviehd.cc/without-remorse-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/xI5rWNMVLDOMtslGeCdT368K1iS.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -246,33 +273,6 @@
       "poster_url": "https://image.tmdb.org/t/p/w342/dvjDkxaXwXiZ9UjDJcZZ7kLlUDD.jpg",
       "year": "2026",
       "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Wet Dreams",
-      "url": "https://hollymoviehd.cc/wet-dreams-2026/",
-      "poster_url": "https://m.media-amazon.com/images/M/MV5BNmU5NmY5ZjUtNWExOC00NTJhLWEwMzktNWYxZWVkMDhkOTUzXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Bad Day",
-      "url": "https://hollymoviehd.cc/bad-day-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Big Baby",
-      "url": "https://hollymoviehd.cc/big-baby-2025/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/7psYxnfWGwNCJvGLFOYQ197lXW5.jpg",
-      "year": "2025",
-      "quality": "BluRay"
     }
   ]
 }
