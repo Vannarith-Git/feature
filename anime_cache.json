@@ -1,12 +1,42 @@
 {
   "source": "Anime",
   "source_url": "https://www.iq.com/wiki/id_id/ranking?channel=4&sort=4&type=1425950065128833%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B",
-  "generated_at": "2026-12-26T06:01:08.837075+00:00",
+  "generated_at": "2026-12-29T03:26:08.263532+00:00",
   "providers": [
     "iQIYI"
   ],
   "feed_errors": [],
   "items": [
+    {
+      "source": "Anime",
+      "source_type": "series",
+      "title": "小蜜蜂嗡嗡之甜蜜花园",
+      "url": "https://www.iq.com/play/isb7mbdq9d?lang=id_id&utm_source=iq_ranking",
+      "poster_url": "https://pic9.iqiyipic.com/image/20261125/a1/d8/a_101794175_m_601_m1_390_540.jpg",
+      "year": null,
+      "quality": null,
+      "category": "Anime · iQIYI",
+      "country": "Japan / China",
+      "provider": "iQIYI",
+      "providers": [
+        "iQIYI"
+      ]
+    },
+    {
+      "source": "Anime",
+      "source_type": "series",
+      "title": "方块宝宝欢乐闯关记",
+      "url": "https://www.iq.com/play/2f53oxskyoh?lang=id_id&utm_source=iq_ranking",
+      "poster_url": "https://pic3.iqiyipic.com/image/20261104/86/9f/a_101760244_m_601_390_540.jpg",
+      "year": null,
+      "quality": null,
+      "category": "Anime · iQIYI",
+      "country": "Japan / China",
+      "provider": "iQIYI",
+      "providers": [
+        "iQIYI"
+      ]
+    },
     {
       "source": "Anime",
       "source_type": "series",
@@ -276,39 +306,45 @@
       "providers": [
         "iQIYI"
       ]
-    },
-    {
-      "source": "Anime",
-      "source_type": "series",
-      "title": "我的世界：JJ 麦奇方块奇遇记",
-      "url": "https://www.iq.com/play/1ncnozc9rl1?lang=id_id&utm_source=iq_ranking",
-      "poster_url": "https://pic6.iqiyipic.com/image/20261102/cf/be/a_101749460_m_601_390_540.jpg",
-      "year": null,
-      "quality": null,
-      "category": "Anime · iQIYI",
-      "country": "Japan / China",
-      "provider": "iQIYI",
-      "providers": [
-        "iQIYI"
-      ]
-    },
-    {
-      "source": "Anime",
-      "source_type": "series",
-      "title": "积木方块欢乐旅",
-      "url": "https://www.iq.com/play/m7qtiogg19?lang=id_id&utm_source=iq_ranking",
-      "poster_url": "https://pic2.iqiyipic.com/image/20261017/96/43/a_101674904_m_601_390_540.jpg",
-      "year": null,
-      "quality": null,
-      "category": "Anime · iQIYI",
-      "country": "Japan / China",
-      "provider": "iQIYI",
-      "providers": [
-        "iQIYI"
-      ]
     }
   ],
   "candidate_results": {
+    "https://www.iq.com/play/isb7mbdq9d?lang=id_id&utm_source=iq_ranking": {
+      "match": true,
+      "item": {
+        "source": "Anime",
+        "source_type": "series",
+        "title": "小蜜蜂嗡嗡之甜蜜花园",
+        "url": "https://www.iq.com/play/isb7mbdq9d?lang=id_id&utm_source=iq_ranking",
+        "poster_url": "https://pic9.iqiyipic.com/image/20261125/a1/d8/a_101794175_m_601_m1_390_540.jpg",
+        "year": null,
+        "quality": null,
+        "category": "Anime · iQIYI",
+        "country": "Japan / China",
+        "provider": "iQIYI",
+        "providers": [
+          "iQIYI"
+        ]
+      }
+    },
+    "https://www.iq.com/play/2f53oxskyoh?lang=id_id&utm_source=iq_ranking": {
+      "match": true,
+      "item": {
+        "source": "Anime",
+        "source_type": "series",
+        "title": "方块宝宝欢乐闯关记",
+        "url": "https://www.iq.com/play/2f53oxskyoh?lang=id_id&utm_source=iq_ranking",
+        "poster_url": "https://pic3.iqiyipic.com/image/20261104/86/9f/a_101760244_m_601_390_540.jpg",
+        "year": null,
+        "quality": null,
+        "category": "Anime · iQIYI",
+        "country": "Japan / China",
+        "provider": "iQIYI",
+        "providers": [
+          "iQIYI"
+        ]
+      }
+    },
     "https://www.iq.com/play/1k4q2ui4mf5?lang=id_id&utm_source=iq_ranking": {
       "match": true,
       "item": {
@@ -623,42 +659,6 @@
         "title": "方块生存：心动名场面",
         "url": "https://www.iq.com/play/22e55c20m6x?lang=id_id&utm_source=iq_ranking",
         "poster_url": "https://pic4.iqiyipic.com/image/20260907/bc/54/a_101461159_m_601_390_540.jpg",
-        "year": null,
-        "quality": null,
-        "category": "Anime · iQIYI",
-        "country": "Japan / China",
-        "provider": "iQIYI",
-        "providers": [
-          "iQIYI"
-        ]
-      }
-    },
-    "https://www.iq.com/play/1ncnozc9rl1?lang=id_id&utm_source=iq_ranking": {
-      "match": true,
-      "item": {
-        "source": "Anime",
-        "source_type": "series",
-        "title": "我的世界：JJ 麦奇方块奇遇记",
-        "url": "https://www.iq.com/play/1ncnozc9rl1?lang=id_id&utm_source=iq_ranking",
-        "poster_url": "https://pic6.iqiyipic.com/image/20261102/cf/be/a_101749460_m_601_390_540.jpg",
-        "year": null,
-        "quality": null,
-        "category": "Anime · iQIYI",
-        "country": "Japan / China",
-        "provider": "iQIYI",
-        "providers": [
-          "iQIYI"
-        ]
-      }
-    },
-    "https://www.iq.com/play/m7qtiogg19?lang=id_id&utm_source=iq_ranking": {
-      "match": true,
-      "item": {
-        "source": "Anime",
-        "source_type": "series",
-        "title": "积木方块欢乐旅",
-        "url": "https://www.iq.com/play/m7qtiogg19?lang=id_id&utm_source=iq_ranking",
-        "poster_url": "https://pic2.iqiyipic.com/image/20261017/96/43/a_101674904_m_601_390_540.jpg",
         "year": null,
         "quality": null,
         "category": "Anime · iQIYI",
