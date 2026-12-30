@@ -2,8 +2,17 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-30T20:32:47.482910+00:00",
+  "generated_at": "2026-12-30T22:24:03.502738+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Jugjugan With VMX Babes",
+      "url": "https://hollymoviehd.cc/jugjugan-with-vmx-babes-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/gQwasdL8lRBiPk4ZzOmhPHX9TUL.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -262,15 +271,6 @@
       "title": "Victorian Psycho",
       "url": "https://hollymoviehd.cc/victorian-psycho-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Snow Globe Town",
-      "url": "https://hollymoviehd.cc/snow-globe-town-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/fpAE3b9ec4USGyT7oKRFV0whZpP.jpg",
       "year": "2026",
       "quality": "HD"
     }
