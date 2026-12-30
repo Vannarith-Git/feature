@@ -2,8 +2,17 @@
   "source": "HollyMovieHD",
   "metadata_source": "Jina public reader",
   "source_url": "https://hollymoviehd.cc/movies/",
-  "generated_at": "2026-12-28T00:52:08.331756+00:00",
+  "generated_at": "2026-12-30T20:32:47.482910+00:00",
   "items": [
+    {
+      "source": "HollyMovieHD",
+      "source_type": "movie",
+      "title": "Warak",
+      "url": "https://hollymoviehd.cc/warak-2026/",
+      "poster_url": "https://image.tmdb.org/t/p/w342/w9ADkk0cpJxV08KodUUK5Cxt1q8.jpg",
+      "year": "2026",
+      "quality": "HD"
+    },
     {
       "source": "HollyMovieHD",
       "source_type": "movie",
@@ -262,15 +271,6 @@
       "title": "Snow Globe Town",
       "url": "https://hollymoviehd.cc/snow-globe-town-2026/",
       "poster_url": "https://image.tmdb.org/t/p/w342/fpAE3b9ec4USGyT7oKRFV0whZpP.jpg",
-      "year": "2026",
-      "quality": "HD"
-    },
-    {
-      "source": "HollyMovieHD",
-      "source_type": "movie",
-      "title": "Christmas in Canterbury",
-      "url": "https://hollymoviehd.cc/christmas-in-canterbury-2026/",
-      "poster_url": "https://image.tmdb.org/t/p/w342/dvjDkxaXwXiZ9UjDJcZZ7kLlUDD.jpg",
       "year": "2026",
       "quality": "HD"
     }
