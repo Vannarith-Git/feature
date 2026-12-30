@@ -1,12 +1,27 @@
 {
   "source": "Anime",
   "source_url": "https://www.iq.com/wiki/id_id/ranking?channel=4&sort=4&type=1425950065128833%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B%3B",
-  "generated_at": "2026-12-30T02:12:55.354029+00:00",
+  "generated_at": "2026-12-30T10:46:20.095492+00:00",
   "providers": [
     "iQIYI"
   ],
   "feed_errors": [],
   "items": [
+    {
+      "source": "Anime",
+      "source_type": "series",
+      "title": "小兰牧场奇遇探险记",
+      "url": "https://www.iq.com/play/ghfnmm5xn5?lang=id_id&utm_source=iq_ranking",
+      "poster_url": "https://pic1.iqiyipic.com/image/20261210/56/67/a_101953763_m_601_390_540.jpg",
+      "year": null,
+      "quality": null,
+      "category": "Anime · iQIYI",
+      "country": "Japan / China",
+      "provider": "iQIYI",
+      "providers": [
+        "iQIYI"
+      ]
+    },
     {
       "source": "Anime",
       "source_type": "series",
@@ -291,24 +306,27 @@
       "providers": [
         "iQIYI"
       ]
-    },
-    {
-      "source": "Anime",
-      "source_type": "series",
-      "title": "植物英雄趣味对决",
-      "url": "https://www.iq.com/play/11r9zdeaqzd?lang=id_id&utm_source=iq_ranking",
-      "poster_url": "https://pic7.iqiyipic.com/image/20261102/f7/4b/a_101749324_m_601_390_540.jpg",
-      "year": null,
-      "quality": null,
-      "category": "Anime · iQIYI",
-      "country": "Japan / China",
-      "provider": "iQIYI",
-      "providers": [
-        "iQIYI"
-      ]
     }
   ],
   "candidate_results": {
+    "https://www.iq.com/play/ghfnmm5xn5?lang=id_id&utm_source=iq_ranking": {
+      "match": true,
+      "item": {
+        "source": "Anime",
+        "source_type": "series",
+        "title": "小兰牧场奇遇探险记",
+        "url": "https://www.iq.com/play/ghfnmm5xn5?lang=id_id&utm_source=iq_ranking",
+        "poster_url": "https://pic1.iqiyipic.com/image/20261210/56/67/a_101953763_m_601_390_540.jpg",
+        "year": null,
+        "quality": null,
+        "category": "Anime · iQIYI",
+        "country": "Japan / China",
+        "provider": "iQIYI",
+        "providers": [
+          "iQIYI"
+        ]
+      }
+    },
     "https://www.iq.com/play/joa9tzijux?lang=id_id&utm_source=iq_ranking": {
       "match": true,
       "item": {
@@ -641,24 +659,6 @@
         "title": "咕嘎的奇妙故事",
         "url": "https://www.iq.com/play/rjr2ielel9?lang=id_id&utm_source=iq_ranking",
         "poster_url": "https://pic1.iqiyipic.com/image/20260917/a6/84/a_101502202_m_601_390_540.jpg",
-        "year": null,
-        "quality": null,
-        "category": "Anime · iQIYI",
-        "country": "Japan / China",
-        "provider": "iQIYI",
-        "providers": [
-          "iQIYI"
-        ]
-      }
-    },
-    "https://www.iq.com/play/11r9zdeaqzd?lang=id_id&utm_source=iq_ranking": {
-      "match": true,
-      "item": {
-        "source": "Anime",
-        "source_type": "series",
-        "title": "植物英雄趣味对决",
-        "url": "https://www.iq.com/play/11r9zdeaqzd?lang=id_id&utm_source=iq_ranking",
-        "poster_url": "https://pic7.iqiyipic.com/image/20261102/f7/4b/a_101749324_m_601_390_540.jpg",
         "year": null,
         "quality": null,
         "category": "Anime · iQIYI",
