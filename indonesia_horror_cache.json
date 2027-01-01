@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2027-01-01T04:15:08.077666+00:00",
+  "generated_at": "2027-01-01T06:38:15.074921+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -43,11 +43,6 @@
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/backrooms": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-29T19:14:06.042543+00:00"
-    },
     "https://www.justwatch.com/id/movie/you-me-us": {
       "match": false,
       "item": null,
@@ -1582,6 +1577,11 @@
         "country": "Indonesia"
       },
       "checked_at": "2027-01-01T00:54:09.511143+00:00"
+    },
+    "https://www.justwatch.com/id/movie/i-still-know-what-you-did-last-summer": {
+      "match": false,
+      "item": null,
+      "checked_at": "2027-01-01T06:38:15.074921+00:00"
     }
   }
 }
