@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2027-01-01T22:28:44.522645+00:00",
+  "generated_at": "2027-01-01T23:10:34.469734+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -43,21 +43,6 @@
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/you-me-us": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-29T23:23:23.536937+00:00"
-    },
-    "https://www.justwatch.com/id/movie/instadocs-jane-doe-v-cornell": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-29T23:23:23.536937+00:00"
-    },
-    "https://www.justwatch.com/id/movie/requiem-for-a-dream": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-29T23:23:23.536937+00:00"
-    },
     "https://www.justwatch.com/id/movie/mirzapur-the-movie": {
       "match": false,
       "item": null,
@@ -1582,6 +1567,21 @@
       "match": false,
       "item": null,
       "checked_at": "2027-01-01T06:38:15.074921+00:00"
+    },
+    "https://www.justwatch.com/id/movie/five-nights-at-freddys": {
+      "match": false,
+      "item": null,
+      "checked_at": "2027-01-01T23:10:34.469734+00:00"
+    },
+    "https://www.justwatch.com/id/movie/the-exorcist-believer": {
+      "match": false,
+      "item": null,
+      "checked_at": "2027-01-01T23:10:34.469734+00:00"
+    },
+    "https://www.justwatch.com/id/movie/night-swim": {
+      "match": false,
+      "item": null,
+      "checked_at": "2027-01-01T23:10:34.469734+00:00"
     }
   }
 }
