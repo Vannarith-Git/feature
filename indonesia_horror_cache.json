@@ -1,7 +1,7 @@
 {
   "source": "Indonesian Horror",
   "source_url": "https://www.justwatch.com/id/movies",
-  "generated_at": "2027-01-02T04:09:43.122797+00:00",
+  "generated_at": "2027-01-02T04:49:04.324077+00:00",
   "providers": [
     "Netflix",
     "Prime Video",
@@ -11,21 +11,6 @@
   ],
   "provider_errors": [],
   "items": [
-    {
-      "source": "Indonesian Horror",
-      "source_type": "movie",
-      "title": "Dosa: Penebusan atau Pengampunan",
-      "url": "https://www.justwatch.com/id/movie/dosa-penebusan-atau-pengampunan",
-      "poster_url": "https://images.justwatch.com/poster/345524325/s332/dosa-penebusan-atau-pengampunan.jpg",
-      "year": "2026",
-      "quality": "HD",
-      "category": "Horror",
-      "country": "Indonesia",
-      "providers": [
-        "Catchplay"
-      ],
-      "provider": "Catchplay"
-    },
     {
       "source": "Indonesian Horror",
       "source_type": "movie",
@@ -43,51 +28,6 @@
     }
   ],
   "candidate_results": {
-    "https://www.justwatch.com/id/movie/mirzapur-the-movie": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-29T23:23:23.536937+00:00"
-    },
-    "https://www.justwatch.com/id/movie/sakamoto-days": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-29T23:23:23.536937+00:00"
-    },
-    "https://www.justwatch.com/id/movie/satans-slaves": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-30T02:48:24.617112+00:00"
-    },
-    "https://www.justwatch.com/id/movie/baththa": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-30T02:48:24.617112+00:00"
-    },
-    "https://www.justwatch.com/id/movie/teenage-mutant-ninja-turtles": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-30T02:48:24.617112+00:00"
-    },
-    "https://www.justwatch.com/id/movie/teenage-mutant-ninja-turtles-out-of-the-shadows": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-30T02:48:24.617112+00:00"
-    },
-    "https://www.justwatch.com/id/movie/goodbye-breasts": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-30T09:09:52.580536+00:00"
-    },
-    "https://www.justwatch.com/id/movie/jannataan-a-journey-of-emotions": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-30T09:09:52.580536+00:00"
-    },
-    "https://www.justwatch.com/id/movie/the-death-of-robin-hood": {
-      "match": false,
-      "item": null,
-      "checked_at": "2026-10-30T09:09:52.580536+00:00"
-    },
     "https://www.justwatch.com/id/movie/fuze": {
       "match": false,
       "item": null,
@@ -1582,6 +1522,51 @@
       "match": false,
       "item": null,
       "checked_at": "2027-01-01T23:10:34.469734+00:00"
+    },
+    "https://www.justwatch.com/id/movie/split": {
+      "match": false,
+      "item": null,
+      "checked_at": "2027-01-02T04:49:04.324077+00:00"
+    },
+    "https://www.justwatch.com/id/movie/get-out": {
+      "match": false,
+      "item": null,
+      "checked_at": "2027-01-02T04:49:04.324077+00:00"
+    },
+    "https://www.justwatch.com/id/movie/ouija-origin-of-evil": {
+      "match": false,
+      "item": null,
+      "checked_at": "2027-01-02T04:49:04.324077+00:00"
+    },
+    "https://www.justwatch.com/id/movie/ma-2019": {
+      "match": false,
+      "item": null,
+      "checked_at": "2027-01-02T04:49:04.324077+00:00"
+    },
+    "https://www.justwatch.com/id/movie/halloween-kills": {
+      "match": false,
+      "item": null,
+      "checked_at": "2027-01-02T04:49:04.324077+00:00"
+    },
+    "https://www.justwatch.com/id/movie/the-skeleton-key": {
+      "match": false,
+      "item": null,
+      "checked_at": "2027-01-02T04:49:04.324077+00:00"
+    },
+    "https://www.justwatch.com/id/movie/ouija": {
+      "match": false,
+      "item": null,
+      "checked_at": "2027-01-02T04:49:04.324077+00:00"
+    },
+    "https://www.justwatch.com/id/movie/dracula-untold": {
+      "match": false,
+      "item": null,
+      "checked_at": "2027-01-02T04:49:04.324077+00:00"
+    },
+    "https://www.justwatch.com/id/movie/the-invisible-man": {
+      "match": false,
+      "item": null,
+      "checked_at": "2027-01-02T04:49:04.324077+00:00"
     }
   }
 }
